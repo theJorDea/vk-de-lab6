@@ -1,0 +1,95 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec,polyglossia}
+\setmainlanguage{russian}
+\setmainfont{Arial}
+\setmonofont{Consolas}
+\usepackage[margin=21mm]{geometry}
+\usepackage{booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\head}[1]{\par\medskip{\large\bfseries #1}\par}
+\begin{document}
+\begin{center}
+{\Large\bfseries Лабораторная работа № 6}\\[5pt]
+{\large Пакетная обработка больших данных}\\[5pt]
+Левин К.В., J3314 \quad VK Education
+\end{center}
+\textbf{Вариант «Python-разработка».} Цель работы — рассчитать частоты и медианные зарплаты для навыков, пар и троек из ДЗ № 3 и проверить влияние порога публикации медианы.
+
+\head{1. Загрузка и подготовка данных}
+\textbf{Bronze.} PySpark 3.5.5 в режиме \texttt{local[2]} прочитал из файла \texttt{hh\_it\_ai\_analysis.csv} все 4\,963 вакансии. Многострочные описания прочитаны с учётом кавычек. В таблице Iceberg все 17 столбцов остались строковыми. По метаданным файлов формат хранения — Parquet. Каталог таблиц хранится в SQLite.
+
+\textbf{Silver.} Отобраны запросы «Python developer» и «Python разработчик» с упоминанием Python или «питон» в названии без учёта регистра. Идентификатор преобразован в целое число, дата публикации — в дату, границы зарплаты — в числа. Из 488 вакансий в партицию за май 2026 г. попали 17, за июнь — 471.
+
+Столбца с навыками в CSV нет. Как в ДЗ № 3, из названия, требований и обязанностей удалены HTML-теги, декодированы спецсимволы. По словарю регулярных выражений получен отсортированный список уникальных навыков для каждой вакансии.
+
+\head{2. Проверки качества}
+\begin{tabular*}{\linewidth}{@{}p{.37\linewidth}@{\extracolsep{\fill}}p{.46\linewidth}r@{}}
+\toprule
+Проверка & Причина & Ошибок\\\midrule
+ID и название заполнены & Определение вакансии & 0\\
+Уникальность ID & Исключение двойного счёта & 0\\
+Дата корректна и не в будущем & Верная месячная партиция & 0\\
+Список непустой, без повторов & Корректная частота стеков & 0\\
+Числа и порядок границ & Корректная середина вилки & 0\\
+Валюта известна & Пересчёт в рубли & 0\\
+Сумма от 10\,000 до 2\,000\,000 ₽ & Ошибка единицы оплаты & 1\\
+\bottomrule
+\end{tabular*}
+
+\head{3. Оценка зарплаты на руки}
+Для двух границ взята середина, для одной — указанная сумма. Из 121 вакансии с зарплатой в рублях в расчёт не вошла одна с вилкой 1\,000–2\,000 ₽. В частотах она сохранена. Шесть сумм в долларах и одна в евро переведены по \href{https://www.cbr.ru/scripts/XML_daily.asp?date_req=28/06/2026}{\underline{курсу ЦБ на 28.06.2026}} (77,0611 и 87,4027 ₽). Итого пригодны 127 зарплат, ещё в 360 вакансиях сумма отсутствует.
+
+В CSV нет признака удержания налога. Принято, что сумма $S$ указана за месяц до налога для резидента РФ без вычетов. Оценка на руки равна $(12S-T(12S))/12$. По \href{https://www.nalog.gov.ru/rn64/news/activities_fts/16639359/}{\underline{шкале НДФЛ}} к частям годового дохода до 2,4 млн ₽, далее до 5, 20, 50 млн ₽ и выше применены соответственно 13, 15, 18, 20 и 22\,\%. Если сумма уже указана на руки, оценка занижена.
+\newpage\setlength{\parskip}{3pt}
+\head{4. Витрина Gold и сверка с ДЗ № 3}
+Для каждого списка навыков построены сочетания без повторений длины 1–3. После \texttt{explode} Spark SQL группирует строки по стеку. Частота учитывает все вакансии, медиана — только известные зарплаты. При равной частоте стеки упорядочены по названиям навыков.
+
+\textbf{Топ-10 по числу вакансий.} В каждой паре столбцов указаны стек и его частота. Значения совпали с ДЗ № 3 во всех трёх разрезах.
+\begin{center}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlrlr@{}}
+\toprule
+Навык & $N$ & Пара & $N$ & Тройка & $N$\\\midrule
+python & 488 & fastapi + python & 119 & django + fastapi + python & 38\\
+fastapi & 119 & django + python & 78 & django + drf + python & 25\\
+django & 78 & python + rest & 56 & fastapi + postgresql + python & 22\\
+rest & 56 & postgresql + python & 53 & fastapi + flask + python & 21\\
+postgresql & 53 & python + sql & 45 & django + python + rest & 19\\
+sql & 45 & django + fastapi & 38 & fastapi + python + rest & 17\\
+llm & 35 & llm + python & 35 & asyncio + fastapi + python & 16\\
+pytest & 32 & pytest + python & 32 & django + postgresql + python & 13\\
+oop & 31 & oop + python & 31 & drf + python + rest & 13\\
+docker & 30 & docker + python & 30 & fastapi + python + sqlalchemy & 13\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Совпали частоты всех 1\,831 стеков (53 навыка, 488 пар и 1\,290 троек). При исходных правилах ДЗ № 3 воспроизведены и все 37 контрольных медиан. Для Python исходная медиана равна 175\,000 ₽ по 121 вакансии. После учёта валютных сумм и исключения выброса медиана до налога составила 180\,000 ₽, после налога — 156\,600 ₽ по 127 вакансиям.
+
+\head{5. Сравнение версий Iceberg}
+Первая версия с порогом 30 зарплат получила метку \texttt{hw3}. После снижения порога до 10 выполнен \texttt{INSERT OVERWRITE}. Ниже приведён вывод из \texttt{lake.db.gold.snapshots} и запрос к прежней версии.
+{\small
+\begin{verbatim}
+committed_at            snapshot_id         parent_id           operation
+2026-12-18 08:12:02.287 9076685568835231040 NULL                append
+2026-12-18 08:12:03.707 4754098895508330903 9076685568835231040 overwrite
+
+SELECT * FROM lake.db.gold VERSION AS OF 'hw3';
+\end{verbatim}}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Опубликованные медианы & Навыки & Пары & Тройки & Всего\\\midrule
+\texttt{hw3}, от 30 зарплат & 2 & 1 & 0 & 3\\
+\texttt{main}, от 10 зарплат & 9 & 9 & 1 & 19\\\bottomrule
+\end{tabular*}
+
+Частоты и три ранее опубликованные медианы не изменились. Добавилось 16 медиан. Например, у Django + FastAPI + Python из 38 вакансий зарплату указали 11. Теперь видна медиана 130\,500 ₽. При малой выборке результат сильнее зависит от отдельных вакансий.
+
+\head{6. Усложнение}
+Прямой доступ из Spark SQL выбран для записи и чтения версий без промежуточного экспорта. Для этого подключены Iceberg 1.9.2 и драйвер SQLite JDBC. При переносе архива в Windows абсолютные пути контейнера мешали чтению. В адаптере PyIceberg путь \texttt{/work/lake} заменяется на каталог распаковки. Проверены 488 строк Silver и по 1\,831 строке обеих версий Gold.
+
+\href{https://github.com/theJorDea/vk-de-lab6}{\underline{github.com/theJorDea/vk-de-lab6}}\qquad
+\href{https://github.com/theJorDea/vk-de-lab6/blob/main/lake.zip}{\underline{Архив SQLite, Silver и Gold}}
+\end{document}
+

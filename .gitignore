@@ -1,0 +1,8 @@
+/input.csv
+/lake/
+/.deps/
+/__pycache__/
+/*.jar
+/preview-*.png
+/pip.log
+/run.log

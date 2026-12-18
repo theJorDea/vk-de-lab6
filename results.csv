@@ -1,0 +1,1832 @@
+n,stack,jobs,paid,median30,median10,rub_count_hw3,rub_median_hw3,top10
+1,python,488,127,156600.0,156600.0,121,175000.0,True
+1,fastapi,119,31,152250.0,152250.0,31,170000.0,True
+1,django,78,19,,130500.0,19,150000.0,True
+1,rest,56,16,,184625.0,14,190000.0,True
+1,postgresql,53,19,,156600.0,18,170000.0,True
+1,sql,45,10,,139635.0,10,160500.0,True
+1,llm,35,10,,174000.0,9,200000.0,True
+1,pytest,32,2,,,2,260000.0,True
+1,oop,31,7,,,7,140000.0,True
+1,docker,30,10,,178250.0,10,205000.0,True
+1,linux,29,6,,,6,140000.0,False
+1,git,28,11,,87000.0,11,100000.0,False
+1,drf,27,6,,,6,200000.0,False
+1,flask,27,9,,,8,205000.0,False
+1,go,23,2,,,1,175000.0,False
+1,asyncio,22,7,,,6,180000.0,False
+1,redis,16,6,,,6,175000.0,False
+1,ci/cd,15,1,,,1,100000.0,False
+1,kubernetes,15,4,,,4,220000.0,False
+1,sqlalchemy,15,7,,,6,155000.0,False
+1,celery,14,5,,,5,150000.0,False
+1,javascript,13,6,,,6,197500.0,False
+1,pandas,13,2,,,2,122500.0,False
+1,react,13,5,,,5,160000.0,False
+1,etl,12,2,,,2,312500.0,False
+1,rabbitmq,12,4,,,4,212500.0,False
+1,java,11,4,,,4,211250.0,False
+1,kafka,11,3,,,3,225000.0,False
+1,gitlab,10,2,,,2,180000.0,False
+1,bash,9,0,,,0,,False
+1,numpy,9,2,,,2,122500.0,False
+1,grpc,8,1,,,1,250000.0,False
+1,playwright,7,0,,,0,,False
+1,selenium,7,2,,,2,137500.0,False
+1,airflow,6,2,,,2,255000.0,False
+1,clickhouse,6,2,,,2,250000.0,False
+1,graphql,6,0,,,0,,False
+1,mysql,6,3,,,3,150000.0,False
+1,typescript,6,0,,,0,,False
+1,jenkins,5,0,,,0,,False
+1,spark,5,0,,,0,,False
+1,pytorch,4,2,,,2,145000.0,False
+1,elasticsearch,3,2,,,2,375000.0,False
+1,mongodb,3,0,,,0,,False
+1,nginx,3,1,,,1,260000.0,False
+1,vue,3,0,,,0,,False
+1,html,2,2,,,2,115000.0,False
+1,css,1,1,,,1,195000.0,False
+1,github actions,1,0,,,0,,False
+1,grafana,1,1,,,0,,False
+1,machine learning,1,0,,,0,,False
+1,prometheus,1,1,,,0,,False
+1,tensorflow,1,1,,,1,140000.0,False
+2,fastapi + python,119,31,152250.0,152250.0,31,170000.0,True
+2,django + python,78,19,,130500.0,19,150000.0,True
+2,python + rest,56,16,,184625.0,14,190000.0,True
+2,postgresql + python,53,19,,156600.0,18,170000.0,True
+2,python + sql,45,10,,139635.0,10,160500.0,True
+2,django + fastapi,38,11,,130500.0,11,150000.0,True
+2,llm + python,35,10,,174000.0,9,200000.0,True
+2,pytest + python,32,2,,,2,260000.0,True
+2,oop + python,31,7,,,7,140000.0,True
+2,docker + python,30,10,,178250.0,10,205000.0,True
+2,linux + python,29,6,,,6,140000.0,False
+2,git + python,28,11,,87000.0,11,100000.0,False
+2,drf + python,27,6,,,6,200000.0,False
+2,flask + python,27,9,,,8,205000.0,False
+2,django + drf,25,6,,,6,200000.0,False
+2,go + python,23,2,,,1,175000.0,False
+2,asyncio + python,22,7,,,6,180000.0,False
+2,fastapi + postgresql,22,5,,,5,150000.0,False
+2,fastapi + flask,21,8,,,7,240000.0,False
+2,django + rest,19,6,,,6,250000.0,False
+2,fastapi + rest,17,7,,,7,180000.0,False
+2,asyncio + fastapi,16,7,,,6,180000.0,False
+2,python + redis,16,6,,,6,175000.0,False
+2,ci/cd + python,15,1,,,1,100000.0,False
+2,kubernetes + python,15,4,,,4,220000.0,False
+2,python + sqlalchemy,15,7,,,6,155000.0,False
+2,celery + python,14,5,,,5,150000.0,False
+2,django + postgresql,13,3,,,3,200000.0,False
+2,drf + rest,13,2,,,2,255000.0,False
+2,fastapi + sqlalchemy,13,6,,,5,160000.0,False
+2,javascript + python,13,6,,,6,197500.0,False
+2,pandas + python,13,2,,,2,122500.0,False
+2,postgresql + rest,13,4,,,3,140000.0,False
+2,python + react,13,5,,,5,160000.0,False
+2,docker + postgresql,12,4,,,4,185000.0,False
+2,etl + python,12,2,,,2,312500.0,False
+2,fastapi + llm,12,1,,,1,200000.0,False
+2,python + rabbitmq,12,4,,,4,212500.0,False
+2,docker + fastapi,11,1,,,1,150000.0,False
+2,docker + kubernetes,11,4,,,4,220000.0,False
+2,drf + fastapi,11,3,,,3,150000.0,False
+2,java + python,11,4,,,4,211250.0,False
+2,kafka + python,11,3,,,3,225000.0,False
+2,django + flask,10,3,,,3,275000.0,False
+2,fastapi + sql,10,1,,,1,60000.0,False
+2,gitlab + python,10,2,,,2,180000.0,False
+2,postgresql + sql,10,4,,,4,145000.0,False
+2,bash + python,9,0,,,0,,False
+2,celery + django,9,2,,,2,275000.0,False
+2,docker + git,9,1,,,1,280000.0,False
+2,llm + postgresql,9,2,,,2,210000.0,False
+2,numpy + python,9,2,,,2,122500.0,False
+2,grpc + python,8,1,,,1,250000.0,False
+2,postgresql + redis,8,2,,,2,135000.0,False
+2,pytest + rest,8,0,,,0,,False
+2,asyncio + flask,7,2,,,1,170000.0,False
+2,django + docker,7,3,,,3,150000.0,False
+2,django + sql,7,0,,,0,,False
+2,fastapi + kubernetes,7,0,,,0,,False
+2,grpc + pytest,7,0,,,0,,False
+2,kubernetes + postgresql,7,2,,,2,220000.0,False
+2,numpy + pandas,7,2,,,2,122500.0,False
+2,playwright + python,7,0,,,0,,False
+2,python + selenium,7,2,,,2,137500.0,False
+2,airflow + python,6,2,,,2,255000.0,False
+2,clickhouse + python,6,2,,,2,250000.0,False
+2,docker + linux,6,3,,,3,165000.0,False
+2,docker + llm,6,1,,,1,220000.0,False
+2,drf + postgresql,6,1,,,1,150000.0,False
+2,fastapi + oop,6,2,,,2,75000.0,False
+2,fastapi + redis,6,2,,,2,135000.0,False
+2,git + postgresql,6,3,,,3,100000.0,False
+2,git + sql,6,3,,,3,140000.0,False
+2,graphql + python,6,0,,,0,,False
+2,grpc + rest,6,1,,,1,250000.0,False
+2,kubernetes + llm,6,1,,,1,220000.0,False
+2,mysql + python,6,3,,,3,150000.0,False
+2,oop + sql,6,2,,,2,100000.0,False
+2,python + typescript,6,0,,,0,,False
+2,rabbitmq + redis,6,4,,,4,212500.0,False
+2,celery + drf,5,2,,,2,275000.0,False
+2,celery + fastapi,5,3,,,3,150000.0,False
+2,ci/cd + gitlab,5,0,,,0,,False
+2,django + oop,5,2,,,2,77500.0,False
+2,docker + sql,5,1,,,1,85000.0,False
+2,fastapi + go,5,1,,,1,175000.0,False
+2,fastapi + react,5,2,,,2,175000.0,False
+2,flask + rest,5,2,,,2,210000.0,False
+2,git + linux,5,1,,,1,45000.0,False
+2,graphql + grpc,5,0,,,0,,False
+2,graphql + pytest,5,0,,,0,,False
+2,graphql + rest,5,0,,,0,,False
+2,javascript + postgresql,5,5,,,5,200000.0,False
+2,jenkins + python,5,0,,,0,,False
+2,kafka + rabbitmq,5,3,,,3,225000.0,False
+2,linux + pytest,5,0,,,0,,False
+2,pytest + sql,5,0,,,0,,False
+2,python + spark,5,0,,,0,,False
+2,bash + linux,4,0,,,0,,False
+2,celery + rabbitmq,4,1,,,1,120000.0,False
+2,celery + redis,4,3,,,3,140000.0,False
+2,celery + sqlalchemy,4,3,,,3,150000.0,False
+2,clickhouse + postgresql,4,1,,,1,150000.0,False
+2,django + go,4,0,,,0,,False
+2,django + linux,4,0,,,0,,False
+2,django + pandas,4,0,,,0,,False
+2,django + redis,4,1,,,1,150000.0,False
+2,django + sqlalchemy,4,1,,,1,150000.0,False
+2,docker + gitlab,4,2,,,2,180000.0,False
+2,docker + pytest,4,1,,,1,280000.0,False
+2,docker + sqlalchemy,4,2,,,2,117500.0,False
+2,etl + sql,4,2,,,2,312500.0,False
+2,fastapi + git,4,2,,,2,90000.0,False
+2,fastapi + javascript,4,1,,,1,200000.0,False
+2,fastapi + kafka,4,0,,,0,,False
+2,flask + sqlalchemy,4,3,,,2,167500.0,False
+2,git + rest,4,2,,,2,100000.0,False
+2,javascript + react,4,2,,,2,180000.0,False
+2,kafka + redis,4,3,,,3,225000.0,False
+2,mysql + postgresql,4,2,,,2,130000.0,False
+2,pandas + spark,4,0,,,0,,False
+2,postgresql + sqlalchemy,4,4,,,4,135000.0,False
+2,python + pytorch,4,2,,,2,145000.0,False
+2,rest + sqlalchemy,4,1,,,1,180000.0,False
+2,asyncio + django,3,1,,,1,250000.0,False
+2,asyncio + rest,3,2,,,2,215000.0,False
+2,asyncio + sqlalchemy,3,2,,,1,180000.0,False
+2,bash + ci/cd,3,0,,,0,,False
+2,celery + postgresql,3,2,,,2,135000.0,False
+2,ci/cd + git,3,0,,,0,,False
+2,clickhouse + redis,3,2,,,2,250000.0,False
+2,django + mysql,3,2,,,2,275000.0,False
+2,django + nginx,3,1,,,1,260000.0,False
+2,drf + go,3,0,,,0,,False
+2,elasticsearch + python,3,2,,,2,375000.0,False
+2,etl + git,3,1,,,1,275000.0,False
+2,etl + pandas,3,0,,,0,,False
+2,fastapi + gitlab,3,1,,,1,150000.0,False
+2,fastapi + linux,3,0,,,0,,False
+2,fastapi + pytest,3,0,,,0,,False
+2,fastapi + typescript,3,0,,,0,,False
+2,flask + postgresql,3,1,,,1,85000.0,False
+2,git + oop,3,2,,,2,100000.0,False
+2,git + pytest,3,1,,,1,280000.0,False
+2,gitlab + jenkins,3,0,,,0,,False
+2,gitlab + kubernetes,3,1,,,1,210000.0,False
+2,gitlab + pytest,3,0,,,0,,False
+2,go + rest,3,0,,,0,,False
+2,java + sql,3,0,,,0,,False
+2,javascript + sql,3,2,,,2,147500.0,False
+2,kafka + pytest,3,0,,,0,,False
+2,kubernetes + pytest,3,0,,,0,,False
+2,kubernetes + sql,3,0,,,0,,False
+2,llm + rest,3,1,,,1,200000.0,False
+2,mongodb + python,3,0,,,0,,False
+2,mongodb + redis,3,0,,,0,,False
+2,nginx + python,3,1,,,1,260000.0,False
+2,oop + rest,3,0,,,0,,False
+2,playwright + rest,3,0,,,0,,False
+2,playwright + selenium,3,0,,,0,,False
+2,postgresql + rabbitmq,3,1,,,1,120000.0,False
+2,postgresql + react,3,2,,,2,180000.0,False
+2,python + vue,3,0,,,0,,False
+2,rest + sql,3,0,,,0,,False
+2,sql + sqlalchemy,3,1,,,1,85000.0,False
+2,airflow + django,2,1,,,1,300000.0,False
+2,airflow + etl,2,0,,,0,,False
+2,airflow + rest,2,1,,,1,300000.0,False
+2,airflow + sql,2,1,,,1,210000.0,False
+2,asyncio + docker,2,0,,,0,,False
+2,asyncio + sql,2,0,,,0,,False
+2,bash + go,2,0,,,0,,False
+2,celery + mysql,2,2,,,2,275000.0,False
+2,ci/cd + docker,2,0,,,0,,False
+2,ci/cd + go,2,0,,,0,,False
+2,ci/cd + jenkins,2,0,,,0,,False
+2,ci/cd + sql,2,0,,,0,,False
+2,clickhouse + fastapi,2,1,,,1,150000.0,False
+2,clickhouse + kafka,2,1,,,1,350000.0,False
+2,django + git,2,0,,,0,,False
+2,django + gitlab,2,1,,,1,150000.0,False
+2,django + javascript,2,1,,,1,200000.0,False
+2,django + numpy,2,0,,,0,,False
+2,django + pytest,2,0,,,0,,False
+2,django + rabbitmq,2,0,,,0,,False
+2,django + react,2,0,,,0,,False
+2,django + typescript,2,0,,,0,,False
+2,docker + drf,2,2,,,2,205000.0,False
+2,docker + etl,2,0,,,0,,False
+2,docker + flask,2,1,,,1,85000.0,False
+2,docker + nginx,2,1,,,1,260000.0,False
+2,docker + redis,2,1,,,1,150000.0,False
+2,docker + rest,2,1,,,1,260000.0,False
+2,drf + flask,2,0,,,0,,False
+2,drf + mysql,2,2,,,2,275000.0,False
+2,drf + pandas,2,0,,,0,,False
+2,drf + react,2,0,,,0,,False
+2,drf + redis,2,1,,,1,150000.0,False
+2,drf + sql,2,0,,,0,,False
+2,drf + sqlalchemy,2,1,,,1,150000.0,False
+2,drf + typescript,2,0,,,0,,False
+2,elasticsearch + mysql,2,1,,,1,400000.0,False
+2,etl + fastapi,2,0,,,0,,False
+2,etl + kafka,2,0,,,0,,False
+2,etl + spark,2,0,,,0,,False
+2,fastapi + mysql,2,1,,,1,150000.0,False
+2,fastapi + numpy,2,0,,,0,,False
+2,fastapi + pandas,2,0,,,0,,False
+2,fastapi + playwright,2,0,,,0,,False
+2,fastapi + rabbitmq,2,1,,,1,120000.0,False
+2,fastapi + vue,2,0,,,0,,False
+2,flask + linux,2,1,,,1,85000.0,False
+2,flask + oop,2,0,,,0,,False
+2,flask + sql,2,1,,,1,85000.0,False
+2,git + java,2,1,,,1,280000.0,False
+2,git + jenkins,2,0,,,0,,False
+2,git + numpy,2,1,,,1,95000.0,False
+2,git + react,2,1,,,1,280000.0,False
+2,gitlab + go,2,0,,,0,,False
+2,gitlab + postgresql,2,1,,,1,150000.0,False
+2,gitlab + redis,2,1,,,1,150000.0,False
+2,gitlab + selenium,2,0,,,0,,False
+2,gitlab + sql,2,0,,,0,,False
+2,grpc + kubernetes,2,0,,,0,,False
+2,grpc + sql,2,0,,,0,,False
+2,html + python,2,2,,,2,115000.0,False
+2,java + rest,2,0,,,0,,False
+2,javascript + llm,2,1,,,1,200000.0,False
+2,javascript + typescript,2,0,,,0,,False
+2,jenkins + pytest,2,0,,,0,,False
+2,jenkins + selenium,2,0,,,0,,False
+2,jenkins + sql,2,0,,,0,,False
+2,linux + postgresql,2,1,,,1,85000.0,False
+2,linux + rest,2,0,,,0,,False
+2,linux + sql,2,1,,,1,85000.0,False
+2,linux + sqlalchemy,2,1,,,1,85000.0,False
+2,llm + react,2,1,,,1,200000.0,False
+2,mongodb + postgresql,2,0,,,0,,False
+2,mongodb + rabbitmq,2,0,,,0,,False
+2,mysql + redis,2,1,,,1,150000.0,False
+2,nginx + sql,2,0,,,0,,False
+2,pandas + rest,2,0,,,0,,False
+2,react + vue,2,0,,,0,,False
+2,redis + sqlalchemy,2,2,,,2,135000.0,False
+2,rest + typescript,2,0,,,0,,False
+2,airflow + clickhouse,1,0,,,0,,False
+2,airflow + drf,1,0,,,0,,False
+2,airflow + fastapi,1,1,,,1,300000.0,False
+2,airflow + flask,1,1,,,1,300000.0,False
+2,airflow + javascript,1,1,,,1,210000.0,False
+2,airflow + kafka,1,0,,,0,,False
+2,airflow + kubernetes,1,0,,,0,,False
+2,airflow + pandas,1,0,,,0,,False
+2,airflow + postgresql,1,1,,,1,210000.0,False
+2,asyncio + ci/cd,1,0,,,0,,False
+2,asyncio + drf,1,0,,,0,,False
+2,asyncio + go,1,0,,,0,,False
+2,asyncio + grpc,1,1,,,1,250000.0,False
+2,asyncio + kubernetes,1,0,,,0,,False
+2,asyncio + linux,1,0,,,0,,False
+2,asyncio + llm,1,0,,,0,,False
+2,asyncio + postgresql,1,0,,,0,,False
+2,asyncio + pytest,1,0,,,0,,False
+2,asyncio + pytorch,1,0,,,0,,False
+2,asyncio + redis,1,0,,,0,,False
+2,bash + git,1,0,,,0,,False
+2,bash + jenkins,1,0,,,0,,False
+2,bash + machine learning,1,0,,,0,,False
+2,bash + pytorch,1,0,,,0,,False
+2,bash + spark,1,0,,,0,,False
+2,celery + clickhouse,1,1,,,1,150000.0,False
+2,celery + docker,1,1,,,1,150000.0,False
+2,celery + elasticsearch,1,1,,,1,400000.0,False
+2,celery + etl,1,0,,,0,,False
+2,celery + flask,1,1,,,1,250000.0,False
+2,celery + git,1,1,,,1,120000.0,False
+2,celery + gitlab,1,1,,,1,150000.0,False
+2,celery + go,1,0,,,0,,False
+2,celery + kafka,1,0,,,0,,False
+2,celery + linux,1,1,,,1,140000.0,False
+2,celery + llm,1,0,,,0,,False
+2,celery + numpy,1,0,,,0,,False
+2,celery + pandas,1,0,,,0,,False
+2,celery + rest,1,0,,,0,,False
+2,celery + typescript,1,0,,,0,,False
+2,ci/cd + fastapi,1,0,,,0,,False
+2,ci/cd + github actions,1,0,,,0,,False
+2,ci/cd + java,1,0,,,0,,False
+2,ci/cd + kafka,1,0,,,0,,False
+2,ci/cd + kubernetes,1,0,,,0,,False
+2,ci/cd + linux,1,0,,,0,,False
+2,ci/cd + oop,1,0,,,0,,False
+2,ci/cd + playwright,1,0,,,0,,False
+2,ci/cd + pytest,1,0,,,0,,False
+2,ci/cd + react,1,1,,,1,100000.0,False
+2,ci/cd + rest,1,0,,,0,,False
+2,ci/cd + selenium,1,0,,,0,,False
+2,clickhouse + django,1,1,,,1,150000.0,False
+2,clickhouse + docker,1,1,,,1,150000.0,False
+2,clickhouse + drf,1,1,,,1,150000.0,False
+2,clickhouse + elasticsearch,1,1,,,1,350000.0,False
+2,clickhouse + etl,1,0,,,0,,False
+2,clickhouse + gitlab,1,1,,,1,150000.0,False
+2,clickhouse + llm,1,0,,,0,,False
+2,clickhouse + mysql,1,1,,,1,150000.0,False
+2,clickhouse + playwright,1,0,,,0,,False
+2,clickhouse + rabbitmq,1,1,,,1,350000.0,False
+2,clickhouse + rest,1,0,,,0,,False
+2,clickhouse + sql,1,0,,,0,,False
+2,clickhouse + sqlalchemy,1,1,,,1,150000.0,False
+2,css + html,1,1,,,1,195000.0,False
+2,css + javascript,1,1,,,1,195000.0,False
+2,css + python,1,1,,,1,195000.0,False
+2,django + elasticsearch,1,1,,,1,400000.0,False
+2,django + grpc,1,1,,,1,250000.0,False
+2,django + kubernetes,1,1,,,1,260000.0,False
+2,django + llm,1,0,,,0,,False
+2,docker + java,1,1,,,1,280000.0,False
+2,docker + javascript,1,1,,,1,85000.0,False
+2,docker + mysql,1,1,,,1,150000.0,False
+2,docker + numpy,1,0,,,0,,False
+2,docker + oop,1,1,,,1,65000.0,False
+2,docker + react,1,1,,,1,280000.0,False
+2,docker + vue,1,0,,,0,,False
+2,drf + elasticsearch,1,1,,,1,400000.0,False
+2,drf + etl,1,0,,,0,,False
+2,drf + gitlab,1,1,,,1,150000.0,False
+2,drf + javascript,1,0,,,0,,False
+2,drf + kubernetes,1,1,,,1,260000.0,False
+2,drf + llm,1,0,,,0,,False
+2,drf + nginx,1,1,,,1,260000.0,False
+2,drf + numpy,1,0,,,0,,False
+2,drf + oop,1,0,,,0,,False
+2,drf + rabbitmq,1,0,,,0,,False
+2,elasticsearch + flask,1,0,,,0,,False
+2,elasticsearch + kafka,1,1,,,1,350000.0,False
+2,elasticsearch + postgresql,1,0,,,0,,False
+2,elasticsearch + rabbitmq,1,1,,,1,350000.0,False
+2,elasticsearch + redis,1,1,,,1,350000.0,False
+2,elasticsearch + rest,1,0,,,0,,False
+2,etl + go,1,0,,,0,,False
+2,etl + numpy,1,0,,,0,,False
+2,etl + postgresql,1,0,,,0,,False
+2,etl + rabbitmq,1,0,,,0,,False
+2,etl + rest,1,0,,,0,,False
+2,fastapi + graphql,1,0,,,0,,False
+2,fastapi + grpc,1,1,,,1,250000.0,False
+2,fastapi + mongodb,1,0,,,0,,False
+2,fastapi + selenium,1,0,,,0,,False
+2,flask + git,1,0,,,0,,False
+2,flask + go,1,0,,,0,,False
+2,flask + javascript,1,1,,,1,85000.0,False
+2,flask + llm,1,0,,,0,,False
+2,flask + mongodb,1,0,,,0,,False
+2,flask + mysql,1,0,,,0,,False
+2,flask + redis,1,0,,,0,,False
+2,flask + typescript,1,0,,,0,,False
+2,git + gitlab,1,0,,,0,,False
+2,git + llm,1,0,,,0,,False
+2,git + machine learning,1,0,,,0,,False
+2,git + pandas,1,1,,,1,95000.0,False
+2,git + playwright,1,0,,,0,,False
+2,git + pytorch,1,0,,,0,,False
+2,git + rabbitmq,1,1,,,1,120000.0,False
+2,git + redis,1,1,,,1,120000.0,False
+2,git + selenium,1,0,,,0,,False
+2,git + spark,1,0,,,0,,False
+2,git + sqlalchemy,1,1,,,1,120000.0,False
+2,github actions + gitlab,1,0,,,0,,False
+2,github actions + python,1,0,,,0,,False
+2,gitlab + java,1,0,,,0,,False
+2,gitlab + kafka,1,0,,,0,,False
+2,gitlab + mysql,1,1,,,1,150000.0,False
+2,gitlab + nginx,1,0,,,0,,False
+2,gitlab + numpy,1,0,,,0,,False
+2,gitlab + playwright,1,0,,,0,,False
+2,gitlab + rest,1,0,,,0,,False
+2,gitlab + sqlalchemy,1,1,,,1,150000.0,False
+2,gitlab + vue,1,0,,,0,,False
+2,go + grafana,1,1,,,0,,False
+2,go + java,1,0,,,0,,False
+2,go + javascript,1,0,,,0,,False
+2,go + jenkins,1,0,,,0,,False
+2,go + kubernetes,1,0,,,0,,False
+2,go + linux,1,0,,,0,,False
+2,go + llm,1,1,,,0,,False
+2,go + prometheus,1,1,,,0,,False
+2,go + react,1,0,,,0,,False
+2,go + sql,1,0,,,0,,False
+2,go + sqlalchemy,1,0,,,0,,False
+2,go + typescript,1,0,,,0,,False
+2,grafana + llm,1,1,,,0,,False
+2,grafana + prometheus,1,1,,,0,,False
+2,grafana + python,1,1,,,0,,False
+2,graphql + mongodb,1,0,,,0,,False
+2,graphql + postgresql,1,0,,,0,,False
+2,graphql + rabbitmq,1,0,,,0,,False
+2,graphql + redis,1,0,,,0,,False
+2,html + javascript,1,1,,,1,195000.0,False
+2,java + javascript,1,0,,,0,,False
+2,java + jenkins,1,0,,,0,,False
+2,java + playwright,1,0,,,0,,False
+2,java + postgresql,1,0,,,0,,False
+2,java + pytest,1,1,,,1,280000.0,False
+2,java + react,1,1,,,1,280000.0,False
+2,java + selenium,1,0,,,0,,False
+2,java + sqlalchemy,1,0,,,0,,False
+2,java + typescript,1,0,,,0,,False
+2,javascript + linux,1,1,,,1,85000.0,False
+2,javascript + sqlalchemy,1,1,,,1,85000.0,False
+2,javascript + vue,1,0,,,0,,False
+2,jenkins + linux,1,0,,,0,,False
+2,jenkins + machine learning,1,0,,,0,,False
+2,jenkins + playwright,1,0,,,0,,False
+2,jenkins + pytorch,1,0,,,0,,False
+2,jenkins + rest,1,0,,,0,,False
+2,jenkins + spark,1,0,,,0,,False
+2,kafka + oop,1,1,,,1,225000.0,False
+2,kafka + postgresql,1,0,,,0,,False
+2,kafka + rest,1,0,,,0,,False
+2,kafka + sql,1,0,,,0,,False
+2,kafka + sqlalchemy,1,0,,,0,,False
+2,kubernetes + nginx,1,1,,,1,260000.0,False
+2,kubernetes + numpy,1,0,,,0,,False
+2,kubernetes + rest,1,1,,,1,260000.0,False
+2,kubernetes + sqlalchemy,1,0,,,0,,False
+2,kubernetes + vue,1,0,,,0,,False
+2,linux + machine learning,1,0,,,0,,False
+2,linux + numpy,1,0,,,0,,False
+2,linux + pandas,1,0,,,0,,False
+2,linux + pytorch,1,0,,,0,,False
+2,linux + redis,1,1,,,1,140000.0,False
+2,linux + spark,1,0,,,0,,False
+2,llm + oop,1,0,,,0,,False
+2,llm + prometheus,1,1,,,0,,False
+2,llm + sql,1,0,,,0,,False
+2,llm + typescript,1,0,,,0,,False
+2,machine learning + python,1,0,,,0,,False
+2,machine learning + pytorch,1,0,,,0,,False
+2,machine learning + spark,1,0,,,0,,False
+2,mongodb + mysql,1,0,,,0,,False
+2,mysql + rabbitmq,1,0,,,0,,False
+2,mysql + rest,1,0,,,0,,False
+2,mysql + sql,1,1,,,1,110000.0,False
+2,mysql + sqlalchemy,1,1,,,1,150000.0,False
+2,nginx + postgresql,1,0,,,0,,False
+2,nginx + pytest,1,0,,,0,,False
+2,nginx + redis,1,0,,,0,,False
+2,nginx + rest,1,1,,,1,260000.0,False
+2,numpy + postgresql,1,1,,,1,95000.0,False
+2,numpy + pytest,1,0,,,0,,False
+2,numpy + pytorch,1,1,,,1,150000.0,False
+2,numpy + rest,1,0,,,0,,False
+2,numpy + spark,1,0,,,0,,False
+2,numpy + typescript,1,0,,,0,,False
+2,numpy + vue,1,0,,,0,,False
+2,oop + playwright,1,0,,,0,,False
+2,oop + postgresql,1,1,,,1,200000.0,False
+2,oop + pytest,1,0,,,0,,False
+2,oop + rabbitmq,1,1,,,1,225000.0,False
+2,oop + react,1,0,,,0,,False
+2,oop + redis,1,1,,,1,225000.0,False
+2,oop + sqlalchemy,1,0,,,0,,False
+2,pandas + postgresql,1,1,,,1,95000.0,False
+2,pandas + pytorch,1,1,,,1,150000.0,False
+2,pandas + sql,1,0,,,0,,False
+2,pandas + typescript,1,0,,,0,,False
+2,playwright + postgresql,1,0,,,0,,False
+2,playwright + pytest,1,0,,,0,,False
+2,playwright + sql,1,0,,,0,,False
+2,postgresql + pytest,1,0,,,0,,False
+2,postgresql + typescript,1,0,,,0,,False
+2,prometheus + python,1,1,,,0,,False
+2,pytest + react,1,1,,,1,280000.0,False
+2,pytest + selenium,1,0,,,0,,False
+2,pytest + sqlalchemy,1,0,,,0,,False
+2,pytest + vue,1,0,,,0,,False
+2,python + tensorflow,1,1,,,1,140000.0,False
+2,pytorch + spark,1,0,,,0,,False
+2,pytorch + tensorflow,1,1,,,1,140000.0,False
+2,rabbitmq + sqlalchemy,1,1,,,1,120000.0,False
+2,react + rest,1,0,,,0,,False
+2,react + sql,1,0,,,0,,False
+2,react + typescript,1,0,,,0,,False
+2,redis + sql,1,0,,,0,,False
+2,rest + selenium,1,0,,,0,,False
+2,selenium + sql,1,0,,,0,,False
+2,spark + sql,1,0,,,0,,False
+3,django + fastapi + python,38,11,,130500.0,11,150000.0,True
+3,django + drf + python,25,6,,,6,200000.0,True
+3,fastapi + postgresql + python,22,5,,,5,150000.0,True
+3,fastapi + flask + python,21,8,,,7,240000.0,True
+3,django + python + rest,19,6,,,6,250000.0,True
+3,fastapi + python + rest,17,7,,,7,180000.0,True
+3,asyncio + fastapi + python,16,7,,,6,180000.0,True
+3,django + postgresql + python,13,3,,,3,200000.0,True
+3,drf + python + rest,13,2,,,2,255000.0,True
+3,fastapi + python + sqlalchemy,13,6,,,5,160000.0,True
+3,postgresql + python + rest,13,4,,,3,140000.0,False
+3,django + drf + rest,12,2,,,2,255000.0,False
+3,docker + postgresql + python,12,4,,,4,185000.0,False
+3,fastapi + llm + python,12,1,,,1,200000.0,False
+3,docker + fastapi + python,11,1,,,1,150000.0,False
+3,docker + kubernetes + python,11,4,,,4,220000.0,False
+3,drf + fastapi + python,11,3,,,3,150000.0,False
+3,django + drf + fastapi,10,3,,,3,150000.0,False
+3,django + fastapi + rest,10,5,,,5,250000.0,False
+3,django + flask + python,10,3,,,3,275000.0,False
+3,fastapi + python + sql,10,1,,,1,60000.0,False
+3,postgresql + python + sql,10,4,,,4,145000.0,False
+3,celery + django + python,9,2,,,2,275000.0,False
+3,docker + git + python,9,1,,,1,280000.0,False
+3,llm + postgresql + python,9,2,,,2,210000.0,False
+3,django + fastapi + flask,8,3,,,3,275000.0,False
+3,postgresql + python + redis,8,2,,,2,135000.0,False
+3,pytest + python + rest,8,0,,,0,,False
+3,asyncio + fastapi + flask,7,2,,,1,170000.0,False
+3,asyncio + flask + python,7,2,,,1,170000.0,False
+3,django + docker + python,7,3,,,3,150000.0,False
+3,django + python + sql,7,0,,,0,,False
+3,docker + fastapi + kubernetes,7,0,,,0,,False
+3,docker + kubernetes + postgresql,7,2,,,2,220000.0,False
+3,fastapi + kubernetes + python,7,0,,,0,,False
+3,grpc + pytest + python,7,0,,,0,,False
+3,kubernetes + postgresql + python,7,2,,,2,220000.0,False
+3,numpy + pandas + python,7,2,,,2,122500.0,False
+3,django + drf + postgresql,6,1,,,1,150000.0,False
+3,docker + fastapi + postgresql,6,1,,,1,150000.0,False
+3,docker + kubernetes + llm,6,1,,,1,220000.0,False
+3,docker + linux + python,6,3,,,3,165000.0,False
+3,docker + llm + postgresql,6,1,,,1,220000.0,False
+3,docker + llm + python,6,1,,,1,220000.0,False
+3,drf + postgresql + python,6,1,,,1,150000.0,False
+3,fastapi + llm + postgresql,6,1,,,1,200000.0,False
+3,fastapi + oop + python,6,2,,,2,75000.0,False
+3,fastapi + postgresql + rest,6,1,,,1,140000.0,False
+3,fastapi + python + redis,6,2,,,2,135000.0,False
+3,git + postgresql + python,6,3,,,3,100000.0,False
+3,git + python + sql,6,3,,,3,140000.0,False
+3,grpc + python + rest,6,1,,,1,250000.0,False
+3,kubernetes + llm + postgresql,6,1,,,1,220000.0,False
+3,kubernetes + llm + python,6,1,,,1,220000.0,False
+3,oop + python + sql,6,2,,,2,100000.0,False
+3,python + rabbitmq + redis,6,4,,,4,212500.0,False
+3,celery + django + drf,5,2,,,2,275000.0,False
+3,celery + drf + python,5,2,,,2,275000.0,False
+3,celery + fastapi + python,5,3,,,3,150000.0,False
+3,ci/cd + gitlab + python,5,0,,,0,,False
+3,django + fastapi + sql,5,0,,,0,,False
+3,django + oop + python,5,2,,,2,77500.0,False
+3,docker + fastapi + llm,5,0,,,0,,False
+3,docker + python + sql,5,1,,,1,85000.0,False
+3,fastapi + go + python,5,1,,,1,175000.0,False
+3,fastapi + kubernetes + llm,5,0,,,0,,False
+3,fastapi + kubernetes + postgresql,5,0,,,0,,False
+3,fastapi + python + react,5,2,,,2,175000.0,False
+3,flask + python + rest,5,2,,,2,210000.0,False
+3,git + linux + python,5,1,,,1,45000.0,False
+3,graphql + grpc + pytest,5,0,,,0,,False
+3,graphql + grpc + python,5,0,,,0,,False
+3,graphql + grpc + rest,5,0,,,0,,False
+3,graphql + pytest + python,5,0,,,0,,False
+3,graphql + pytest + rest,5,0,,,0,,False
+3,graphql + python + rest,5,0,,,0,,False
+3,grpc + pytest + rest,5,0,,,0,,False
+3,javascript + postgresql + python,5,5,,,5,200000.0,False
+3,kafka + python + rabbitmq,5,3,,,3,225000.0,False
+3,linux + pytest + python,5,0,,,0,,False
+3,pytest + python + sql,5,0,,,0,,False
+3,bash + linux + python,4,0,,,0,,False
+3,celery + fastapi + sqlalchemy,4,3,,,3,150000.0,False
+3,celery + python + rabbitmq,4,1,,,1,120000.0,False
+3,celery + python + redis,4,3,,,3,140000.0,False
+3,celery + python + sqlalchemy,4,3,,,3,150000.0,False
+3,clickhouse + postgresql + python,4,1,,,1,150000.0,False
+3,django + fastapi + oop,4,1,,,1,90000.0,False
+3,django + fastapi + postgresql,4,1,,,1,150000.0,False
+3,django + fastapi + sqlalchemy,4,1,,,1,150000.0,False
+3,django + flask + rest,4,2,,,2,210000.0,False
+3,django + go + python,4,0,,,0,,False
+3,django + linux + python,4,0,,,0,,False
+3,django + pandas + python,4,0,,,0,,False
+3,django + postgresql + rest,4,0,,,0,,False
+3,django + python + redis,4,1,,,1,150000.0,False
+3,django + python + sqlalchemy,4,1,,,1,150000.0,False
+3,docker + gitlab + python,4,2,,,2,180000.0,False
+3,docker + pytest + python,4,1,,,1,280000.0,False
+3,docker + python + sqlalchemy,4,2,,,2,117500.0,False
+3,drf + fastapi + rest,4,1,,,1,250000.0,False
+3,etl + python + sql,4,2,,,2,312500.0,False
+3,fastapi + flask + rest,4,2,,,2,210000.0,False
+3,fastapi + git + python,4,2,,,2,90000.0,False
+3,fastapi + javascript + python,4,1,,,1,200000.0,False
+3,fastapi + kafka + python,4,0,,,0,,False
+3,fastapi + postgresql + redis,4,2,,,2,135000.0,False
+3,flask + python + sqlalchemy,4,3,,,2,167500.0,False
+3,git + python + rest,4,2,,,2,100000.0,False
+3,javascript + python + react,4,2,,,2,180000.0,False
+3,kafka + python + redis,4,3,,,3,225000.0,False
+3,mysql + postgresql + python,4,2,,,2,130000.0,False
+3,pandas + python + spark,4,0,,,0,,False
+3,postgresql + python + sqlalchemy,4,4,,,4,135000.0,False
+3,python + rest + sqlalchemy,4,1,,,1,180000.0,False
+3,asyncio + django + fastapi,3,1,,,1,250000.0,False
+3,asyncio + django + python,3,1,,,1,250000.0,False
+3,asyncio + fastapi + sqlalchemy,3,2,,,1,180000.0,False
+3,asyncio + python + rest,3,2,,,2,215000.0,False
+3,asyncio + python + sqlalchemy,3,2,,,1,180000.0,False
+3,bash + ci/cd + python,3,0,,,0,,False
+3,celery + postgresql + python,3,2,,,2,135000.0,False
+3,celery + postgresql + redis,3,2,,,2,135000.0,False
+3,ci/cd + git + python,3,0,,,0,,False
+3,clickhouse + python + redis,3,2,,,2,250000.0,False
+3,django + docker + postgresql,3,1,,,1,150000.0,False
+3,django + mysql + python,3,2,,,2,275000.0,False
+3,django + nginx + python,3,1,,,1,260000.0,False
+3,django + postgresql + redis,3,1,,,1,150000.0,False
+3,docker + fastapi + sqlalchemy,3,1,,,1,150000.0,False
+3,docker + git + pytest,3,1,,,1,280000.0,False
+3,drf + fastapi + postgresql,3,1,,,1,150000.0,False
+3,drf + go + python,3,0,,,0,,False
+3,drf + postgresql + rest,3,0,,,0,,False
+3,etl + git + python,3,1,,,1,275000.0,False
+3,etl + pandas + python,3,0,,,0,,False
+3,fastapi + flask + sqlalchemy,3,2,,,1,250000.0,False
+3,fastapi + gitlab + python,3,1,,,1,150000.0,False
+3,fastapi + linux + python,3,0,,,0,,False
+3,fastapi + postgresql + sql,3,0,,,0,,False
+3,fastapi + postgresql + sqlalchemy,3,3,,,3,150000.0,False
+3,fastapi + pytest + python,3,0,,,0,,False
+3,fastapi + python + typescript,3,0,,,0,,False
+3,fastapi + rest + sqlalchemy,3,1,,,1,180000.0,False
+3,flask + postgresql + python,3,1,,,1,85000.0,False
+3,git + oop + python,3,2,,,2,100000.0,False
+3,git + pytest + python,3,1,,,1,280000.0,False
+3,gitlab + jenkins + python,3,0,,,0,,False
+3,gitlab + kubernetes + python,3,1,,,1,210000.0,False
+3,gitlab + pytest + python,3,0,,,0,,False
+3,go + python + rest,3,0,,,0,,False
+3,java + python + sql,3,0,,,0,,False
+3,javascript + python + sql,3,2,,,2,147500.0,False
+3,kafka + pytest + python,3,0,,,0,,False
+3,kafka + rabbitmq + redis,3,3,,,3,225000.0,False
+3,kubernetes + pytest + python,3,0,,,0,,False
+3,kubernetes + python + sql,3,0,,,0,,False
+3,llm + python + rest,3,1,,,1,200000.0,False
+3,mongodb + python + redis,3,0,,,0,,False
+3,oop + python + rest,3,0,,,0,,False
+3,playwright + python + rest,3,0,,,0,,False
+3,playwright + python + selenium,3,0,,,0,,False
+3,postgresql + python + rabbitmq,3,1,,,1,120000.0,False
+3,postgresql + python + react,3,2,,,2,180000.0,False
+3,python + rest + sql,3,0,,,0,,False
+3,python + sql + sqlalchemy,3,1,,,1,85000.0,False
+3,airflow + django + python,2,1,,,1,300000.0,False
+3,airflow + django + rest,2,1,,,1,300000.0,False
+3,airflow + etl + python,2,0,,,0,,False
+3,airflow + python + rest,2,1,,,1,300000.0,False
+3,airflow + python + sql,2,1,,,1,210000.0,False
+3,asyncio + django + flask,2,0,,,0,,False
+3,asyncio + docker + fastapi,2,0,,,0,,False
+3,asyncio + docker + python,2,0,,,0,,False
+3,asyncio + fastapi + rest,2,2,,,2,215000.0,False
+3,asyncio + python + sql,2,0,,,0,,False
+3,bash + go + python,2,0,,,0,,False
+3,celery + django + fastapi,2,1,,,1,150000.0,False
+3,celery + django + mysql,2,2,,,2,275000.0,False
+3,celery + django + postgresql,2,1,,,1,150000.0,False
+3,celery + django + rabbitmq,2,0,,,0,,False
+3,celery + django + redis,2,1,,,1,150000.0,False
+3,celery + django + sqlalchemy,2,1,,,1,150000.0,False
+3,celery + drf + mysql,2,2,,,2,275000.0,False
+3,celery + drf + postgresql,2,1,,,1,150000.0,False
+3,celery + drf + redis,2,1,,,1,150000.0,False
+3,celery + fastapi + postgresql,2,2,,,2,135000.0,False
+3,celery + fastapi + redis,2,2,,,2,135000.0,False
+3,celery + mysql + python,2,2,,,2,275000.0,False
+3,celery + postgresql + sqlalchemy,2,2,,,2,135000.0,False
+3,celery + redis + sqlalchemy,2,2,,,2,135000.0,False
+3,ci/cd + docker + git,2,0,,,0,,False
+3,ci/cd + docker + python,2,0,,,0,,False
+3,ci/cd + gitlab + go,2,0,,,0,,False
+3,ci/cd + gitlab + jenkins,2,0,,,0,,False
+3,ci/cd + go + python,2,0,,,0,,False
+3,ci/cd + jenkins + python,2,0,,,0,,False
+3,ci/cd + python + sql,2,0,,,0,,False
+3,clickhouse + fastapi + postgresql,2,1,,,1,150000.0,False
+3,clickhouse + fastapi + python,2,1,,,1,150000.0,False
+3,clickhouse + kafka + python,2,1,,,1,350000.0,False
+3,clickhouse + postgresql + redis,2,1,,,1,150000.0,False
+3,django + docker + drf,2,2,,,2,205000.0,False
+3,django + docker + fastapi,2,1,,,1,150000.0,False
+3,django + docker + gitlab,2,1,,,1,150000.0,False
+3,django + docker + linux,2,0,,,0,,False
+3,django + docker + nginx,2,1,,,1,260000.0,False
+3,django + docker + redis,2,1,,,1,150000.0,False
+3,django + docker + rest,2,1,,,1,260000.0,False
+3,django + docker + sql,2,0,,,0,,False
+3,django + docker + sqlalchemy,2,1,,,1,150000.0,False
+3,django + drf + flask,2,0,,,0,,False
+3,django + drf + go,2,0,,,0,,False
+3,django + drf + mysql,2,2,,,2,275000.0,False
+3,django + drf + pandas,2,0,,,0,,False
+3,django + drf + react,2,0,,,0,,False
+3,django + drf + redis,2,1,,,1,150000.0,False
+3,django + drf + sql,2,0,,,0,,False
+3,django + drf + sqlalchemy,2,1,,,1,150000.0,False
+3,django + drf + typescript,2,0,,,0,,False
+3,django + fastapi + go,2,0,,,0,,False
+3,django + fastapi + linux,2,0,,,0,,False
+3,django + fastapi + mysql,2,1,,,1,150000.0,False
+3,django + fastapi + pandas,2,0,,,0,,False
+3,django + fastapi + react,2,0,,,0,,False
+3,django + fastapi + redis,2,1,,,1,150000.0,False
+3,django + git + postgresql,2,0,,,0,,False
+3,django + git + python,2,0,,,0,,False
+3,django + gitlab + postgresql,2,1,,,1,150000.0,False
+3,django + gitlab + python,2,1,,,1,150000.0,False
+3,django + gitlab + redis,2,1,,,1,150000.0,False
+3,django + javascript + python,2,1,,,1,200000.0,False
+3,django + mysql + postgresql,2,1,,,1,150000.0,False
+3,django + nginx + sql,2,0,,,0,,False
+3,django + numpy + pandas,2,0,,,0,,False
+3,django + numpy + python,2,0,,,0,,False
+3,django + oop + rest,2,0,,,0,,False
+3,django + pandas + rest,2,0,,,0,,False
+3,django + postgresql + sql,2,0,,,0,,False
+3,django + pytest + python,2,0,,,0,,False
+3,django + python + rabbitmq,2,0,,,0,,False
+3,django + python + react,2,0,,,0,,False
+3,django + python + typescript,2,0,,,0,,False
+3,django + rest + typescript,2,0,,,0,,False
+3,docker + drf + python,2,2,,,2,205000.0,False
+3,docker + etl + git,2,0,,,0,,False
+3,docker + etl + python,2,0,,,0,,False
+3,docker + fastapi + gitlab,2,1,,,1,150000.0,False
+3,docker + flask + python,2,1,,,1,85000.0,False
+3,docker + git + linux,2,0,,,0,,False
+3,docker + git + postgresql,2,0,,,0,,False
+3,docker + git + sql,2,0,,,0,,False
+3,docker + gitlab + kubernetes,2,1,,,1,210000.0,False
+3,docker + gitlab + postgresql,2,1,,,1,150000.0,False
+3,docker + gitlab + redis,2,1,,,1,150000.0,False
+3,docker + linux + postgresql,2,1,,,1,85000.0,False
+3,docker + linux + pytest,2,0,,,0,,False
+3,docker + linux + sql,2,1,,,1,85000.0,False
+3,docker + linux + sqlalchemy,2,1,,,1,85000.0,False
+3,docker + nginx + python,2,1,,,1,260000.0,False
+3,docker + postgresql + redis,2,1,,,1,150000.0,False
+3,docker + postgresql + sql,2,1,,,1,85000.0,False
+3,docker + postgresql + sqlalchemy,2,2,,,2,117500.0,False
+3,docker + python + redis,2,1,,,1,150000.0,False
+3,docker + python + rest,2,1,,,1,260000.0,False
+3,docker + sql + sqlalchemy,2,1,,,1,85000.0,False
+3,drf + fastapi + flask,2,0,,,0,,False
+3,drf + fastapi + react,2,0,,,0,,False
+3,drf + fastapi + sql,2,0,,,0,,False
+3,drf + fastapi + sqlalchemy,2,1,,,1,150000.0,False
+3,drf + flask + python,2,0,,,0,,False
+3,drf + go + rest,2,0,,,0,,False
+3,drf + mysql + python,2,2,,,2,275000.0,False
+3,drf + pandas + python,2,0,,,0,,False
+3,drf + pandas + rest,2,0,,,0,,False
+3,drf + postgresql + redis,2,1,,,1,150000.0,False
+3,drf + python + react,2,0,,,0,,False
+3,drf + python + redis,2,1,,,1,150000.0,False
+3,drf + python + sql,2,0,,,0,,False
+3,drf + python + sqlalchemy,2,1,,,1,150000.0,False
+3,drf + python + typescript,2,0,,,0,,False
+3,drf + rest + typescript,2,0,,,0,,False
+3,elasticsearch + mysql + python,2,1,,,1,400000.0,False
+3,etl + fastapi + python,2,0,,,0,,False
+3,etl + git + sql,2,1,,,1,275000.0,False
+3,etl + kafka + python,2,0,,,0,,False
+3,etl + pandas + spark,2,0,,,0,,False
+3,etl + python + spark,2,0,,,0,,False
+3,fastapi + gitlab + pytest,2,0,,,0,,False
+3,fastapi + javascript + llm,2,1,,,1,200000.0,False
+3,fastapi + javascript + react,2,1,,,1,200000.0,False
+3,fastapi + kafka + pytest,2,0,,,0,,False
+3,fastapi + mysql + postgresql,2,1,,,1,150000.0,False
+3,fastapi + mysql + python,2,1,,,1,150000.0,False
+3,fastapi + numpy + python,2,0,,,0,,False
+3,fastapi + oop + rest,2,0,,,0,,False
+3,fastapi + pandas + python,2,0,,,0,,False
+3,fastapi + playwright + python,2,0,,,0,,False
+3,fastapi + postgresql + rabbitmq,2,1,,,1,120000.0,False
+3,fastapi + postgresql + react,2,1,,,1,200000.0,False
+3,fastapi + python + rabbitmq,2,1,,,1,120000.0,False
+3,fastapi + python + vue,2,0,,,0,,False
+3,fastapi + rabbitmq + redis,2,1,,,1,120000.0,False
+3,fastapi + redis + sqlalchemy,2,2,,,2,135000.0,False
+3,flask + linux + python,2,1,,,1,85000.0,False
+3,flask + oop + python,2,0,,,0,,False
+3,flask + python + sql,2,1,,,1,85000.0,False
+3,git + java + python,2,1,,,1,280000.0,False
+3,git + jenkins + python,2,0,,,0,,False
+3,git + linux + pytest,2,0,,,0,,False
+3,git + numpy + python,2,1,,,1,95000.0,False
+3,git + oop + sql,2,2,,,2,100000.0,False
+3,git + postgresql + rest,2,1,,,1,100000.0,False
+3,git + python + react,2,1,,,1,280000.0,False
+3,gitlab + go + python,2,0,,,0,,False
+3,gitlab + jenkins + selenium,2,0,,,0,,False
+3,gitlab + postgresql + python,2,1,,,1,150000.0,False
+3,gitlab + postgresql + redis,2,1,,,1,150000.0,False
+3,gitlab + python + redis,2,1,,,1,150000.0,False
+3,gitlab + python + selenium,2,0,,,0,,False
+3,gitlab + python + sql,2,0,,,0,,False
+3,grpc + kubernetes + pytest,2,0,,,0,,False
+3,grpc + kubernetes + python,2,0,,,0,,False
+3,grpc + kubernetes + sql,2,0,,,0,,False
+3,grpc + pytest + sql,2,0,,,0,,False
+3,grpc + python + sql,2,0,,,0,,False
+3,java + python + rest,2,0,,,0,,False
+3,java + rest + sql,2,0,,,0,,False
+3,javascript + llm + python,2,1,,,1,200000.0,False
+3,javascript + postgresql + react,2,2,,,2,180000.0,False
+3,javascript + postgresql + sql,2,2,,,2,147500.0,False
+3,javascript + python + typescript,2,0,,,0,,False
+3,jenkins + pytest + python,2,0,,,0,,False
+3,jenkins + python + selenium,2,0,,,0,,False
+3,jenkins + python + sql,2,0,,,0,,False
+3,kubernetes + pytest + sql,2,0,,,0,,False
+3,linux + postgresql + python,2,1,,,1,85000.0,False
+3,linux + python + rest,2,0,,,0,,False
+3,linux + python + sql,2,1,,,1,85000.0,False
+3,linux + python + sqlalchemy,2,1,,,1,85000.0,False
+3,linux + sql + sqlalchemy,2,1,,,1,85000.0,False
+3,llm + python + react,2,1,,,1,200000.0,False
+3,mongodb + postgresql + python,2,0,,,0,,False
+3,mongodb + postgresql + redis,2,0,,,0,,False
+3,mongodb + python + rabbitmq,2,0,,,0,,False
+3,mongodb + rabbitmq + redis,2,0,,,0,,False
+3,mysql + python + redis,2,1,,,1,150000.0,False
+3,nginx + python + sql,2,0,,,0,,False
+3,pandas + python + rest,2,0,,,0,,False
+3,postgresql + rabbitmq + redis,2,1,,,1,120000.0,False
+3,postgresql + redis + sqlalchemy,2,2,,,2,135000.0,False
+3,python + react + vue,2,0,,,0,,False
+3,python + redis + sqlalchemy,2,2,,,2,135000.0,False
+3,python + rest + typescript,2,0,,,0,,False
+3,airflow + clickhouse + etl,1,0,,,0,,False
+3,airflow + clickhouse + kafka,1,0,,,0,,False
+3,airflow + clickhouse + python,1,0,,,0,,False
+3,airflow + django + drf,1,0,,,0,,False
+3,airflow + django + fastapi,1,1,,,1,300000.0,False
+3,airflow + django + flask,1,1,,,1,300000.0,False
+3,airflow + django + pandas,1,0,,,0,,False
+3,airflow + drf + pandas,1,0,,,0,,False
+3,airflow + drf + python,1,0,,,0,,False
+3,airflow + drf + rest,1,0,,,0,,False
+3,airflow + etl + kafka,1,0,,,0,,False
+3,airflow + fastapi + flask,1,1,,,1,300000.0,False
+3,airflow + fastapi + python,1,1,,,1,300000.0,False
+3,airflow + fastapi + rest,1,1,,,1,300000.0,False
+3,airflow + flask + python,1,1,,,1,300000.0,False
+3,airflow + flask + rest,1,1,,,1,300000.0,False
+3,airflow + javascript + postgresql,1,1,,,1,210000.0,False
+3,airflow + javascript + python,1,1,,,1,210000.0,False
+3,airflow + javascript + sql,1,1,,,1,210000.0,False
+3,airflow + kafka + python,1,0,,,0,,False
+3,airflow + kubernetes + python,1,0,,,0,,False
+3,airflow + kubernetes + sql,1,0,,,0,,False
+3,airflow + pandas + python,1,0,,,0,,False
+3,airflow + pandas + rest,1,0,,,0,,False
+3,airflow + postgresql + python,1,1,,,1,210000.0,False
+3,airflow + postgresql + sql,1,1,,,1,210000.0,False
+3,asyncio + ci/cd + python,1,0,,,0,,False
+3,asyncio + ci/cd + sql,1,0,,,0,,False
+3,asyncio + django + drf,1,0,,,0,,False
+3,asyncio + django + grpc,1,1,,,1,250000.0,False
+3,asyncio + django + llm,1,0,,,0,,False
+3,asyncio + django + rest,1,1,,,1,250000.0,False
+3,asyncio + django + sql,1,0,,,0,,False
+3,asyncio + docker + kubernetes,1,0,,,0,,False
+3,asyncio + docker + sqlalchemy,1,0,,,0,,False
+3,asyncio + drf + fastapi,1,0,,,0,,False
+3,asyncio + drf + flask,1,0,,,0,,False
+3,asyncio + drf + llm,1,0,,,0,,False
+3,asyncio + drf + python,1,0,,,0,,False
+3,asyncio + fastapi + go,1,0,,,0,,False
+3,asyncio + fastapi + grpc,1,1,,,1,250000.0,False
+3,asyncio + fastapi + kubernetes,1,0,,,0,,False
+3,asyncio + fastapi + linux,1,0,,,0,,False
+3,asyncio + fastapi + llm,1,0,,,0,,False
+3,asyncio + fastapi + postgresql,1,0,,,0,,False
+3,asyncio + fastapi + redis,1,0,,,0,,False
+3,asyncio + fastapi + sql,1,0,,,0,,False
+3,asyncio + flask + linux,1,0,,,0,,False
+3,asyncio + flask + llm,1,0,,,0,,False
+3,asyncio + flask + sql,1,0,,,0,,False
+3,asyncio + flask + sqlalchemy,1,1,,,0,,False
+3,asyncio + go + python,1,0,,,0,,False
+3,asyncio + grpc + python,1,1,,,1,250000.0,False
+3,asyncio + grpc + rest,1,1,,,1,250000.0,False
+3,asyncio + kubernetes + python,1,0,,,0,,False
+3,asyncio + kubernetes + sqlalchemy,1,0,,,0,,False
+3,asyncio + linux + python,1,0,,,0,,False
+3,asyncio + llm + python,1,0,,,0,,False
+3,asyncio + postgresql + python,1,0,,,0,,False
+3,asyncio + postgresql + redis,1,0,,,0,,False
+3,asyncio + pytest + python,1,0,,,0,,False
+3,asyncio + python + pytorch,1,0,,,0,,False
+3,asyncio + python + redis,1,0,,,0,,False
+3,asyncio + rest + sqlalchemy,1,1,,,1,180000.0,False
+3,bash + ci/cd + linux,1,0,,,0,,False
+3,bash + git + jenkins,1,0,,,0,,False
+3,bash + git + linux,1,0,,,0,,False
+3,bash + git + machine learning,1,0,,,0,,False
+3,bash + git + python,1,0,,,0,,False
+3,bash + git + pytorch,1,0,,,0,,False
+3,bash + git + spark,1,0,,,0,,False
+3,bash + go + linux,1,0,,,0,,False
+3,bash + jenkins + linux,1,0,,,0,,False
+3,bash + jenkins + machine learning,1,0,,,0,,False
+3,bash + jenkins + python,1,0,,,0,,False
+3,bash + jenkins + pytorch,1,0,,,0,,False
+3,bash + jenkins + spark,1,0,,,0,,False
+3,bash + linux + machine learning,1,0,,,0,,False
+3,bash + linux + pytorch,1,0,,,0,,False
+3,bash + linux + spark,1,0,,,0,,False
+3,bash + machine learning + python,1,0,,,0,,False
+3,bash + machine learning + pytorch,1,0,,,0,,False
+3,bash + machine learning + spark,1,0,,,0,,False
+3,bash + python + pytorch,1,0,,,0,,False
+3,bash + python + spark,1,0,,,0,,False
+3,bash + pytorch + spark,1,0,,,0,,False
+3,celery + clickhouse + django,1,1,,,1,150000.0,False
+3,celery + clickhouse + docker,1,1,,,1,150000.0,False
+3,celery + clickhouse + drf,1,1,,,1,150000.0,False
+3,celery + clickhouse + fastapi,1,1,,,1,150000.0,False
+3,celery + clickhouse + gitlab,1,1,,,1,150000.0,False
+3,celery + clickhouse + mysql,1,1,,,1,150000.0,False
+3,celery + clickhouse + postgresql,1,1,,,1,150000.0,False
+3,celery + clickhouse + python,1,1,,,1,150000.0,False
+3,celery + clickhouse + redis,1,1,,,1,150000.0,False
+3,celery + clickhouse + sqlalchemy,1,1,,,1,150000.0,False
+3,celery + django + docker,1,1,,,1,150000.0,False
+3,celery + django + elasticsearch,1,1,,,1,400000.0,False
+3,celery + django + gitlab,1,1,,,1,150000.0,False
+3,celery + django + go,1,0,,,0,,False
+3,celery + django + numpy,1,0,,,0,,False
+3,celery + django + pandas,1,0,,,0,,False
+3,celery + django + rest,1,0,,,0,,False
+3,celery + django + typescript,1,0,,,0,,False
+3,celery + docker + drf,1,1,,,1,150000.0,False
+3,celery + docker + fastapi,1,1,,,1,150000.0,False
+3,celery + docker + gitlab,1,1,,,1,150000.0,False
+3,celery + docker + mysql,1,1,,,1,150000.0,False
+3,celery + docker + postgresql,1,1,,,1,150000.0,False
+3,celery + docker + python,1,1,,,1,150000.0,False
+3,celery + docker + redis,1,1,,,1,150000.0,False
+3,celery + docker + sqlalchemy,1,1,,,1,150000.0,False
+3,celery + drf + elasticsearch,1,1,,,1,400000.0,False
+3,celery + drf + fastapi,1,1,,,1,150000.0,False
+3,celery + drf + gitlab,1,1,,,1,150000.0,False
+3,celery + drf + numpy,1,0,,,0,,False
+3,celery + drf + pandas,1,0,,,0,,False
+3,celery + drf + rabbitmq,1,0,,,0,,False
+3,celery + drf + rest,1,0,,,0,,False
+3,celery + drf + sqlalchemy,1,1,,,1,150000.0,False
+3,celery + drf + typescript,1,0,,,0,,False
+3,celery + elasticsearch + mysql,1,1,,,1,400000.0,False
+3,celery + elasticsearch + python,1,1,,,1,400000.0,False
+3,celery + etl + kafka,1,0,,,0,,False
+3,celery + etl + python,1,0,,,0,,False
+3,celery + etl + rabbitmq,1,0,,,0,,False
+3,celery + fastapi + flask,1,1,,,1,250000.0,False
+3,celery + fastapi + git,1,1,,,1,120000.0,False
+3,celery + fastapi + gitlab,1,1,,,1,150000.0,False
+3,celery + fastapi + go,1,0,,,0,,False
+3,celery + fastapi + llm,1,0,,,0,,False
+3,celery + fastapi + mysql,1,1,,,1,150000.0,False
+3,celery + fastapi + rabbitmq,1,1,,,1,120000.0,False
+3,celery + flask + python,1,1,,,1,250000.0,False
+3,celery + flask + sqlalchemy,1,1,,,1,250000.0,False
+3,celery + git + postgresql,1,1,,,1,120000.0,False
+3,celery + git + python,1,1,,,1,120000.0,False
+3,celery + git + rabbitmq,1,1,,,1,120000.0,False
+3,celery + git + redis,1,1,,,1,120000.0,False
+3,celery + git + sqlalchemy,1,1,,,1,120000.0,False
+3,celery + gitlab + mysql,1,1,,,1,150000.0,False
+3,celery + gitlab + postgresql,1,1,,,1,150000.0,False
+3,celery + gitlab + python,1,1,,,1,150000.0,False
+3,celery + gitlab + redis,1,1,,,1,150000.0,False
+3,celery + gitlab + sqlalchemy,1,1,,,1,150000.0,False
+3,celery + go + python,1,0,,,0,,False
+3,celery + go + sqlalchemy,1,0,,,0,,False
+3,celery + kafka + python,1,0,,,0,,False
+3,celery + kafka + rabbitmq,1,0,,,0,,False
+3,celery + linux + python,1,1,,,1,140000.0,False
+3,celery + linux + redis,1,1,,,1,140000.0,False
+3,celery + llm + python,1,0,,,0,,False
+3,celery + mysql + postgresql,1,1,,,1,150000.0,False
+3,celery + mysql + redis,1,1,,,1,150000.0,False
+3,celery + mysql + sqlalchemy,1,1,,,1,150000.0,False
+3,celery + numpy + pandas,1,0,,,0,,False
+3,celery + numpy + python,1,0,,,0,,False
+3,celery + numpy + rest,1,0,,,0,,False
+3,celery + numpy + typescript,1,0,,,0,,False
+3,celery + pandas + python,1,0,,,0,,False
+3,celery + pandas + rest,1,0,,,0,,False
+3,celery + pandas + typescript,1,0,,,0,,False
+3,celery + postgresql + rabbitmq,1,1,,,1,120000.0,False
+3,celery + python + rest,1,0,,,0,,False
+3,celery + python + typescript,1,0,,,0,,False
+3,celery + rabbitmq + redis,1,1,,,1,120000.0,False
+3,celery + rabbitmq + sqlalchemy,1,1,,,1,120000.0,False
+3,celery + rest + typescript,1,0,,,0,,False
+3,ci/cd + fastapi + gitlab,1,0,,,0,,False
+3,ci/cd + fastapi + kafka,1,0,,,0,,False
+3,ci/cd + fastapi + pytest,1,0,,,0,,False
+3,ci/cd + fastapi + python,1,0,,,0,,False
+3,ci/cd + git + gitlab,1,0,,,0,,False
+3,ci/cd + git + java,1,0,,,0,,False
+3,ci/cd + git + jenkins,1,0,,,0,,False
+3,ci/cd + git + playwright,1,0,,,0,,False
+3,ci/cd + git + rest,1,0,,,0,,False
+3,ci/cd + git + selenium,1,0,,,0,,False
+3,ci/cd + git + sql,1,0,,,0,,False
+3,ci/cd + github actions + gitlab,1,0,,,0,,False
+3,ci/cd + github actions + python,1,0,,,0,,False
+3,ci/cd + gitlab + java,1,0,,,0,,False
+3,ci/cd + gitlab + kafka,1,0,,,0,,False
+3,ci/cd + gitlab + kubernetes,1,0,,,0,,False
+3,ci/cd + gitlab + playwright,1,0,,,0,,False
+3,ci/cd + gitlab + pytest,1,0,,,0,,False
+3,ci/cd + gitlab + rest,1,0,,,0,,False
+3,ci/cd + gitlab + selenium,1,0,,,0,,False
+3,ci/cd + gitlab + sql,1,0,,,0,,False
+3,ci/cd + go + jenkins,1,0,,,0,,False
+3,ci/cd + go + kubernetes,1,0,,,0,,False
+3,ci/cd + java + jenkins,1,0,,,0,,False
+3,ci/cd + java + playwright,1,0,,,0,,False
+3,ci/cd + java + python,1,0,,,0,,False
+3,ci/cd + java + rest,1,0,,,0,,False
+3,ci/cd + java + selenium,1,0,,,0,,False
+3,ci/cd + java + sql,1,0,,,0,,False
+3,ci/cd + jenkins + playwright,1,0,,,0,,False
+3,ci/cd + jenkins + rest,1,0,,,0,,False
+3,ci/cd + jenkins + selenium,1,0,,,0,,False
+3,ci/cd + jenkins + sql,1,0,,,0,,False
+3,ci/cd + kafka + pytest,1,0,,,0,,False
+3,ci/cd + kafka + python,1,0,,,0,,False
+3,ci/cd + kubernetes + python,1,0,,,0,,False
+3,ci/cd + linux + python,1,0,,,0,,False
+3,ci/cd + oop + python,1,0,,,0,,False
+3,ci/cd + playwright + python,1,0,,,0,,False
+3,ci/cd + playwright + rest,1,0,,,0,,False
+3,ci/cd + playwright + selenium,1,0,,,0,,False
+3,ci/cd + playwright + sql,1,0,,,0,,False
+3,ci/cd + pytest + python,1,0,,,0,,False
+3,ci/cd + python + react,1,1,,,1,100000.0,False
+3,ci/cd + python + rest,1,0,,,0,,False
+3,ci/cd + python + selenium,1,0,,,0,,False
+3,ci/cd + rest + selenium,1,0,,,0,,False
+3,ci/cd + rest + sql,1,0,,,0,,False
+3,ci/cd + selenium + sql,1,0,,,0,,False
+3,clickhouse + django + docker,1,1,,,1,150000.0,False
+3,clickhouse + django + drf,1,1,,,1,150000.0,False
+3,clickhouse + django + fastapi,1,1,,,1,150000.0,False
+3,clickhouse + django + gitlab,1,1,,,1,150000.0,False
+3,clickhouse + django + mysql,1,1,,,1,150000.0,False
+3,clickhouse + django + postgresql,1,1,,,1,150000.0,False
+3,clickhouse + django + python,1,1,,,1,150000.0,False
+3,clickhouse + django + redis,1,1,,,1,150000.0,False
+3,clickhouse + django + sqlalchemy,1,1,,,1,150000.0,False
+3,clickhouse + docker + drf,1,1,,,1,150000.0,False
+3,clickhouse + docker + fastapi,1,1,,,1,150000.0,False
+3,clickhouse + docker + gitlab,1,1,,,1,150000.0,False
+3,clickhouse + docker + mysql,1,1,,,1,150000.0,False
+3,clickhouse + docker + postgresql,1,1,,,1,150000.0,False
+3,clickhouse + docker + python,1,1,,,1,150000.0,False
+3,clickhouse + docker + redis,1,1,,,1,150000.0,False
+3,clickhouse + docker + sqlalchemy,1,1,,,1,150000.0,False
+3,clickhouse + drf + fastapi,1,1,,,1,150000.0,False
+3,clickhouse + drf + gitlab,1,1,,,1,150000.0,False
+3,clickhouse + drf + mysql,1,1,,,1,150000.0,False
+3,clickhouse + drf + postgresql,1,1,,,1,150000.0,False
+3,clickhouse + drf + python,1,1,,,1,150000.0,False
+3,clickhouse + drf + redis,1,1,,,1,150000.0,False
+3,clickhouse + drf + sqlalchemy,1,1,,,1,150000.0,False
+3,clickhouse + elasticsearch + kafka,1,1,,,1,350000.0,False
+3,clickhouse + elasticsearch + python,1,1,,,1,350000.0,False
+3,clickhouse + elasticsearch + rabbitmq,1,1,,,1,350000.0,False
+3,clickhouse + elasticsearch + redis,1,1,,,1,350000.0,False
+3,clickhouse + etl + kafka,1,0,,,0,,False
+3,clickhouse + etl + python,1,0,,,0,,False
+3,clickhouse + fastapi + gitlab,1,1,,,1,150000.0,False
+3,clickhouse + fastapi + mysql,1,1,,,1,150000.0,False
+3,clickhouse + fastapi + playwright,1,0,,,0,,False
+3,clickhouse + fastapi + redis,1,1,,,1,150000.0,False
+3,clickhouse + fastapi + rest,1,0,,,0,,False
+3,clickhouse + fastapi + sqlalchemy,1,1,,,1,150000.0,False
+3,clickhouse + gitlab + mysql,1,1,,,1,150000.0,False
+3,clickhouse + gitlab + postgresql,1,1,,,1,150000.0,False
+3,clickhouse + gitlab + python,1,1,,,1,150000.0,False
+3,clickhouse + gitlab + redis,1,1,,,1,150000.0,False
+3,clickhouse + gitlab + sqlalchemy,1,1,,,1,150000.0,False
+3,clickhouse + kafka + rabbitmq,1,1,,,1,350000.0,False
+3,clickhouse + kafka + redis,1,1,,,1,350000.0,False
+3,clickhouse + llm + postgresql,1,0,,,0,,False
+3,clickhouse + llm + python,1,0,,,0,,False
+3,clickhouse + llm + sql,1,0,,,0,,False
+3,clickhouse + mysql + postgresql,1,1,,,1,150000.0,False
+3,clickhouse + mysql + python,1,1,,,1,150000.0,False
+3,clickhouse + mysql + redis,1,1,,,1,150000.0,False
+3,clickhouse + mysql + sqlalchemy,1,1,,,1,150000.0,False
+3,clickhouse + playwright + postgresql,1,0,,,0,,False
+3,clickhouse + playwright + python,1,0,,,0,,False
+3,clickhouse + playwright + rest,1,0,,,0,,False
+3,clickhouse + postgresql + rest,1,0,,,0,,False
+3,clickhouse + postgresql + sql,1,0,,,0,,False
+3,clickhouse + postgresql + sqlalchemy,1,1,,,1,150000.0,False
+3,clickhouse + python + rabbitmq,1,1,,,1,350000.0,False
+3,clickhouse + python + rest,1,0,,,0,,False
+3,clickhouse + python + sql,1,0,,,0,,False
+3,clickhouse + python + sqlalchemy,1,1,,,1,150000.0,False
+3,clickhouse + rabbitmq + redis,1,1,,,1,350000.0,False
+3,clickhouse + redis + sqlalchemy,1,1,,,1,150000.0,False
+3,css + html + javascript,1,1,,,1,195000.0,False
+3,css + html + python,1,1,,,1,195000.0,False
+3,css + javascript + python,1,1,,,1,195000.0,False
+3,django + docker + flask,1,0,,,0,,False
+3,django + docker + git,1,0,,,0,,False
+3,django + docker + kubernetes,1,1,,,1,260000.0,False
+3,django + docker + mysql,1,1,,,1,150000.0,False
+3,django + docker + oop,1,1,,,1,65000.0,False
+3,django + docker + pytest,1,0,,,0,,False
+3,django + drf + elasticsearch,1,1,,,1,400000.0,False
+3,django + drf + gitlab,1,1,,,1,150000.0,False
+3,django + drf + javascript,1,0,,,0,,False
+3,django + drf + kubernetes,1,1,,,1,260000.0,False
+3,django + drf + llm,1,0,,,0,,False
+3,django + drf + nginx,1,1,,,1,260000.0,False
+3,django + drf + numpy,1,0,,,0,,False
+3,django + drf + oop,1,0,,,0,,False
+3,django + drf + rabbitmq,1,0,,,0,,False
+3,django + elasticsearch + mysql,1,1,,,1,400000.0,False
+3,django + elasticsearch + python,1,1,,,1,400000.0,False
+3,django + fastapi + gitlab,1,1,,,1,150000.0,False
+3,django + fastapi + grpc,1,1,,,1,250000.0,False
+3,django + fastapi + javascript,1,0,,,0,,False
+3,django + fastapi + llm,1,0,,,0,,False
+3,django + fastapi + numpy,1,0,,,0,,False
+3,django + fastapi + typescript,1,0,,,0,,False
+3,django + flask + llm,1,0,,,0,,False
+3,django + flask + oop,1,0,,,0,,False
+3,django + flask + sql,1,0,,,0,,False
+3,django + flask + sqlalchemy,1,0,,,0,,False
+3,django + git + linux,1,0,,,0,,False
+3,django + git + pytest,1,0,,,0,,False
+3,django + git + rest,1,0,,,0,,False
+3,django + gitlab + mysql,1,1,,,1,150000.0,False
+3,django + gitlab + nginx,1,0,,,0,,False
+3,django + gitlab + sql,1,0,,,0,,False
+3,django + gitlab + sqlalchemy,1,1,,,1,150000.0,False
+3,django + go + javascript,1,0,,,0,,False
+3,django + go + react,1,0,,,0,,False
+3,django + go + rest,1,0,,,0,,False
+3,django + go + sql,1,0,,,0,,False
+3,django + go + sqlalchemy,1,0,,,0,,False
+3,django + grpc + python,1,1,,,1,250000.0,False
+3,django + grpc + rest,1,1,,,1,250000.0,False
+3,django + javascript + postgresql,1,1,,,1,200000.0,False
+3,django + javascript + react,1,0,,,0,,False
+3,django + javascript + sql,1,0,,,0,,False
+3,django + kubernetes + nginx,1,1,,,1,260000.0,False
+3,django + kubernetes + python,1,1,,,1,260000.0,False
+3,django + kubernetes + rest,1,1,,,1,260000.0,False
+3,django + linux + pandas,1,0,,,0,,False
+3,django + linux + postgresql,1,0,,,0,,False
+3,django + linux + pytest,1,0,,,0,,False
+3,django + linux + rest,1,0,,,0,,False
+3,django + linux + sql,1,0,,,0,,False
+3,django + linux + sqlalchemy,1,0,,,0,,False
+3,django + llm + python,1,0,,,0,,False
+3,django + mysql + redis,1,1,,,1,150000.0,False
+3,django + mysql + sqlalchemy,1,1,,,1,150000.0,False
+3,django + nginx + postgresql,1,0,,,0,,False
+3,django + nginx + pytest,1,0,,,0,,False
+3,django + nginx + redis,1,0,,,0,,False
+3,django + nginx + rest,1,1,,,1,260000.0,False
+3,django + numpy + rest,1,0,,,0,,False
+3,django + numpy + typescript,1,0,,,0,,False
+3,django + oop + sqlalchemy,1,0,,,0,,False
+3,django + pandas + typescript,1,0,,,0,,False
+3,django + postgresql + pytest,1,0,,,0,,False
+3,django + postgresql + react,1,0,,,0,,False
+3,django + postgresql + sqlalchemy,1,1,,,1,150000.0,False
+3,django + postgresql + typescript,1,0,,,0,,False
+3,django + pytest + rest,1,0,,,0,,False
+3,django + pytest + sql,1,0,,,0,,False
+3,django + react + rest,1,0,,,0,,False
+3,django + react + sql,1,0,,,0,,False
+3,django + react + typescript,1,0,,,0,,False
+3,django + redis + sql,1,0,,,0,,False
+3,django + redis + sqlalchemy,1,1,,,1,150000.0,False
+3,django + rest + sql,1,0,,,0,,False
+3,django + rest + sqlalchemy,1,0,,,0,,False
+3,django + sql + sqlalchemy,1,0,,,0,,False
+3,docker + drf + fastapi,1,1,,,1,150000.0,False
+3,docker + drf + gitlab,1,1,,,1,150000.0,False
+3,docker + drf + kubernetes,1,1,,,1,260000.0,False
+3,docker + drf + mysql,1,1,,,1,150000.0,False
+3,docker + drf + nginx,1,1,,,1,260000.0,False
+3,docker + drf + postgresql,1,1,,,1,150000.0,False
+3,docker + drf + redis,1,1,,,1,150000.0,False
+3,docker + drf + rest,1,1,,,1,260000.0,False
+3,docker + drf + sqlalchemy,1,1,,,1,150000.0,False
+3,docker + etl + fastapi,1,0,,,0,,False
+3,docker + etl + sql,1,0,,,0,,False
+3,docker + fastapi + git,1,0,,,0,,False
+3,docker + fastapi + linux,1,0,,,0,,False
+3,docker + fastapi + mysql,1,1,,,1,150000.0,False
+3,docker + fastapi + numpy,1,0,,,0,,False
+3,docker + fastapi + pytest,1,0,,,0,,False
+3,docker + fastapi + redis,1,1,,,1,150000.0,False
+3,docker + fastapi + sql,1,0,,,0,,False
+3,docker + fastapi + vue,1,0,,,0,,False
+3,docker + flask + javascript,1,1,,,1,85000.0,False
+3,docker + flask + linux,1,1,,,1,85000.0,False
+3,docker + flask + postgresql,1,1,,,1,85000.0,False
+3,docker + flask + sql,1,1,,,1,85000.0,False
+3,docker + flask + sqlalchemy,1,1,,,1,85000.0,False
+3,docker + git + java,1,1,,,1,280000.0,False
+3,docker + git + react,1,1,,,1,280000.0,False
+3,docker + git + rest,1,0,,,0,,False
+3,docker + gitlab + mysql,1,1,,,1,150000.0,False
+3,docker + gitlab + nginx,1,0,,,0,,False
+3,docker + gitlab + numpy,1,0,,,0,,False
+3,docker + gitlab + pytest,1,0,,,0,,False
+3,docker + gitlab + sql,1,0,,,0,,False
+3,docker + gitlab + sqlalchemy,1,1,,,1,150000.0,False
+3,docker + gitlab + vue,1,0,,,0,,False
+3,docker + java + pytest,1,1,,,1,280000.0,False
+3,docker + java + python,1,1,,,1,280000.0,False
+3,docker + java + react,1,1,,,1,280000.0,False
+3,docker + javascript + linux,1,1,,,1,85000.0,False
+3,docker + javascript + postgresql,1,1,,,1,85000.0,False
+3,docker + javascript + python,1,1,,,1,85000.0,False
+3,docker + javascript + sql,1,1,,,1,85000.0,False
+3,docker + javascript + sqlalchemy,1,1,,,1,85000.0,False
+3,docker + kubernetes + nginx,1,1,,,1,260000.0,False
+3,docker + kubernetes + numpy,1,0,,,0,,False
+3,docker + kubernetes + pytest,1,0,,,0,,False
+3,docker + kubernetes + rest,1,1,,,1,260000.0,False
+3,docker + kubernetes + sqlalchemy,1,0,,,0,,False
+3,docker + kubernetes + vue,1,0,,,0,,False
+3,docker + linux + rest,1,0,,,0,,False
+3,docker + mysql + postgresql,1,1,,,1,150000.0,False
+3,docker + mysql + python,1,1,,,1,150000.0,False
+3,docker + mysql + redis,1,1,,,1,150000.0,False
+3,docker + mysql + sqlalchemy,1,1,,,1,150000.0,False
+3,docker + nginx + postgresql,1,0,,,0,,False
+3,docker + nginx + redis,1,0,,,0,,False
+3,docker + nginx + rest,1,1,,,1,260000.0,False
+3,docker + nginx + sql,1,0,,,0,,False
+3,docker + numpy + pytest,1,0,,,0,,False
+3,docker + numpy + python,1,0,,,0,,False
+3,docker + numpy + vue,1,0,,,0,,False
+3,docker + oop + python,1,1,,,1,65000.0,False
+3,docker + postgresql + pytest,1,0,,,0,,False
+3,docker + postgresql + rest,1,0,,,0,,False
+3,docker + pytest + react,1,1,,,1,280000.0,False
+3,docker + pytest + rest,1,0,,,0,,False
+3,docker + pytest + vue,1,0,,,0,,False
+3,docker + python + react,1,1,,,1,280000.0,False
+3,docker + python + vue,1,0,,,0,,False
+3,docker + redis + sql,1,0,,,0,,False
+3,docker + redis + sqlalchemy,1,1,,,1,150000.0,False
+3,drf + elasticsearch + mysql,1,1,,,1,400000.0,False
+3,drf + elasticsearch + python,1,1,,,1,400000.0,False
+3,drf + etl + go,1,0,,,0,,False
+3,drf + etl + python,1,0,,,0,,False
+3,drf + etl + rest,1,0,,,0,,False
+3,drf + fastapi + gitlab,1,1,,,1,150000.0,False
+3,drf + fastapi + go,1,0,,,0,,False
+3,drf + fastapi + javascript,1,0,,,0,,False
+3,drf + fastapi + llm,1,0,,,0,,False
+3,drf + fastapi + mysql,1,1,,,1,150000.0,False
+3,drf + fastapi + oop,1,0,,,0,,False
+3,drf + fastapi + redis,1,1,,,1,150000.0,False
+3,drf + fastapi + typescript,1,0,,,0,,False
+3,drf + flask + llm,1,0,,,0,,False
+3,drf + flask + oop,1,0,,,0,,False
+3,drf + flask + rest,1,0,,,0,,False
+3,drf + flask + sqlalchemy,1,0,,,0,,False
+3,drf + gitlab + mysql,1,1,,,1,150000.0,False
+3,drf + gitlab + postgresql,1,1,,,1,150000.0,False
+3,drf + gitlab + python,1,1,,,1,150000.0,False
+3,drf + gitlab + redis,1,1,,,1,150000.0,False
+3,drf + gitlab + sqlalchemy,1,1,,,1,150000.0,False
+3,drf + go + javascript,1,0,,,0,,False
+3,drf + go + react,1,0,,,0,,False
+3,drf + go + sql,1,0,,,0,,False
+3,drf + javascript + python,1,0,,,0,,False
+3,drf + javascript + react,1,0,,,0,,False
+3,drf + javascript + sql,1,0,,,0,,False
+3,drf + kubernetes + nginx,1,1,,,1,260000.0,False
+3,drf + kubernetes + python,1,1,,,1,260000.0,False
+3,drf + kubernetes + rest,1,1,,,1,260000.0,False
+3,drf + llm + python,1,0,,,0,,False
+3,drf + mysql + postgresql,1,1,,,1,150000.0,False
+3,drf + mysql + redis,1,1,,,1,150000.0,False
+3,drf + mysql + sqlalchemy,1,1,,,1,150000.0,False
+3,drf + nginx + python,1,1,,,1,260000.0,False
+3,drf + nginx + rest,1,1,,,1,260000.0,False
+3,drf + numpy + pandas,1,0,,,0,,False
+3,drf + numpy + python,1,0,,,0,,False
+3,drf + numpy + rest,1,0,,,0,,False
+3,drf + numpy + typescript,1,0,,,0,,False
+3,drf + oop + python,1,0,,,0,,False
+3,drf + oop + rest,1,0,,,0,,False
+3,drf + oop + sqlalchemy,1,0,,,0,,False
+3,drf + pandas + typescript,1,0,,,0,,False
+3,drf + postgresql + react,1,0,,,0,,False
+3,drf + postgresql + sql,1,0,,,0,,False
+3,drf + postgresql + sqlalchemy,1,1,,,1,150000.0,False
+3,drf + postgresql + typescript,1,0,,,0,,False
+3,drf + python + rabbitmq,1,0,,,0,,False
+3,drf + react + rest,1,0,,,0,,False
+3,drf + react + sql,1,0,,,0,,False
+3,drf + react + typescript,1,0,,,0,,False
+3,drf + redis + sqlalchemy,1,1,,,1,150000.0,False
+3,drf + rest + sql,1,0,,,0,,False
+3,drf + rest + sqlalchemy,1,0,,,0,,False
+3,elasticsearch + flask + mysql,1,0,,,0,,False
+3,elasticsearch + flask + postgresql,1,0,,,0,,False
+3,elasticsearch + flask + python,1,0,,,0,,False
+3,elasticsearch + flask + rest,1,0,,,0,,False
+3,elasticsearch + kafka + python,1,1,,,1,350000.0,False
+3,elasticsearch + kafka + rabbitmq,1,1,,,1,350000.0,False
+3,elasticsearch + kafka + redis,1,1,,,1,350000.0,False
+3,elasticsearch + mysql + postgresql,1,0,,,0,,False
+3,elasticsearch + mysql + rest,1,0,,,0,,False
+3,elasticsearch + postgresql + python,1,0,,,0,,False
+3,elasticsearch + postgresql + rest,1,0,,,0,,False
+3,elasticsearch + python + rabbitmq,1,1,,,1,350000.0,False
+3,elasticsearch + python + redis,1,1,,,1,350000.0,False
+3,elasticsearch + python + rest,1,0,,,0,,False
+3,elasticsearch + rabbitmq + redis,1,1,,,1,350000.0,False
+3,etl + fastapi + git,1,0,,,0,,False
+3,etl + fastapi + postgresql,1,0,,,0,,False
+3,etl + fastapi + sql,1,0,,,0,,False
+3,etl + go + python,1,0,,,0,,False
+3,etl + go + rest,1,0,,,0,,False
+3,etl + kafka + rabbitmq,1,0,,,0,,False
+3,etl + numpy + pandas,1,0,,,0,,False
+3,etl + numpy + python,1,0,,,0,,False
+3,etl + numpy + spark,1,0,,,0,,False
+3,etl + postgresql + python,1,0,,,0,,False
+3,etl + postgresql + sql,1,0,,,0,,False
+3,etl + python + rabbitmq,1,0,,,0,,False
+3,etl + python + rest,1,0,,,0,,False
+3,fastapi + flask + git,1,0,,,0,,False
+3,fastapi + flask + go,1,0,,,0,,False
+3,fastapi + flask + linux,1,0,,,0,,False
+3,fastapi + flask + llm,1,0,,,0,,False
+3,fastapi + flask + oop,1,0,,,0,,False
+3,fastapi + flask + sql,1,0,,,0,,False
+3,fastapi + flask + typescript,1,0,,,0,,False
+3,fastapi + git + oop,1,1,,,1,60000.0,False
+3,fastapi + git + postgresql,1,1,,,1,120000.0,False
+3,fastapi + git + rabbitmq,1,1,,,1,120000.0,False
+3,fastapi + git + redis,1,1,,,1,120000.0,False
+3,fastapi + git + sql,1,1,,,1,60000.0,False
+3,fastapi + git + sqlalchemy,1,1,,,1,120000.0,False
+3,fastapi + gitlab + kafka,1,0,,,0,,False
+3,fastapi + gitlab + kubernetes,1,0,,,0,,False
+3,fastapi + gitlab + mysql,1,1,,,1,150000.0,False
+3,fastapi + gitlab + numpy,1,0,,,0,,False
+3,fastapi + gitlab + postgresql,1,1,,,1,150000.0,False
+3,fastapi + gitlab + redis,1,1,,,1,150000.0,False
+3,fastapi + gitlab + sqlalchemy,1,1,,,1,150000.0,False
+3,fastapi + gitlab + vue,1,0,,,0,,False
+3,fastapi + go + javascript,1,0,,,0,,False
+3,fastapi + go + react,1,0,,,0,,False
+3,fastapi + go + sql,1,0,,,0,,False
+3,fastapi + go + sqlalchemy,1,0,,,0,,False
+3,fastapi + graphql + mongodb,1,0,,,0,,False
+3,fastapi + graphql + postgresql,1,0,,,0,,False
+3,fastapi + graphql + python,1,0,,,0,,False
+3,fastapi + graphql + rabbitmq,1,0,,,0,,False
+3,fastapi + graphql + redis,1,0,,,0,,False
+3,fastapi + grpc + python,1,1,,,1,250000.0,False
+3,fastapi + grpc + rest,1,1,,,1,250000.0,False
+3,fastapi + javascript + postgresql,1,1,,,1,200000.0,False
+3,fastapi + javascript + sql,1,0,,,0,,False
+3,fastapi + javascript + typescript,1,0,,,0,,False
+3,fastapi + kafka + postgresql,1,0,,,0,,False
+3,fastapi + kafka + redis,1,0,,,0,,False
+3,fastapi + kafka + sql,1,0,,,0,,False
+3,fastapi + kafka + sqlalchemy,1,0,,,0,,False
+3,fastapi + kubernetes + numpy,1,0,,,0,,False
+3,fastapi + kubernetes + pytest,1,0,,,0,,False
+3,fastapi + kubernetes + sqlalchemy,1,0,,,0,,False
+3,fastapi + kubernetes + vue,1,0,,,0,,False
+3,fastapi + linux + pandas,1,0,,,0,,False
+3,fastapi + linux + sql,1,0,,,0,,False
+3,fastapi + linux + sqlalchemy,1,0,,,0,,False
+3,fastapi + llm + react,1,1,,,1,200000.0,False
+3,fastapi + llm + typescript,1,0,,,0,,False
+3,fastapi + mongodb + postgresql,1,0,,,0,,False
+3,fastapi + mongodb + python,1,0,,,0,,False
+3,fastapi + mongodb + rabbitmq,1,0,,,0,,False
+3,fastapi + mongodb + redis,1,0,,,0,,False
+3,fastapi + mysql + redis,1,1,,,1,150000.0,False
+3,fastapi + mysql + sqlalchemy,1,1,,,1,150000.0,False
+3,fastapi + numpy + pandas,1,0,,,0,,False
+3,fastapi + numpy + pytest,1,0,,,0,,False
+3,fastapi + numpy + vue,1,0,,,0,,False
+3,fastapi + oop + sql,1,1,,,1,60000.0,False
+3,fastapi + oop + sqlalchemy,1,0,,,0,,False
+3,fastapi + playwright + postgresql,1,0,,,0,,False
+3,fastapi + playwright + rest,1,0,,,0,,False
+3,fastapi + playwright + selenium,1,0,,,0,,False
+3,fastapi + postgresql + typescript,1,0,,,0,,False
+3,fastapi + pytest + sqlalchemy,1,0,,,0,,False
+3,fastapi + pytest + vue,1,0,,,0,,False
+3,fastapi + python + selenium,1,0,,,0,,False
+3,fastapi + rabbitmq + sqlalchemy,1,1,,,1,120000.0,False
+3,fastapi + react + rest,1,0,,,0,,False
+3,fastapi + react + sql,1,0,,,0,,False
+3,fastapi + react + typescript,1,0,,,0,,False
+3,fastapi + react + vue,1,0,,,0,,False
+3,fastapi + rest + sql,1,0,,,0,,False
+3,fastapi + rest + typescript,1,0,,,0,,False
+3,fastapi + sql + sqlalchemy,1,0,,,0,,False
+3,flask + git + python,1,0,,,0,,False
+3,flask + go + python,1,0,,,0,,False
+3,flask + javascript + linux,1,1,,,1,85000.0,False
+3,flask + javascript + postgresql,1,1,,,1,85000.0,False
+3,flask + javascript + python,1,1,,,1,85000.0,False
+3,flask + javascript + sql,1,1,,,1,85000.0,False
+3,flask + javascript + sqlalchemy,1,1,,,1,85000.0,False
+3,flask + linux + postgresql,1,1,,,1,85000.0,False
+3,flask + linux + sql,1,1,,,1,85000.0,False
+3,flask + linux + sqlalchemy,1,1,,,1,85000.0,False
+3,flask + llm + python,1,0,,,0,,False
+3,flask + mongodb + postgresql,1,0,,,0,,False
+3,flask + mongodb + python,1,0,,,0,,False
+3,flask + mongodb + redis,1,0,,,0,,False
+3,flask + mysql + postgresql,1,0,,,0,,False
+3,flask + mysql + python,1,0,,,0,,False
+3,flask + mysql + rest,1,0,,,0,,False
+3,flask + oop + rest,1,0,,,0,,False
+3,flask + oop + sqlalchemy,1,0,,,0,,False
+3,flask + postgresql + redis,1,0,,,0,,False
+3,flask + postgresql + rest,1,0,,,0,,False
+3,flask + postgresql + sql,1,1,,,1,85000.0,False
+3,flask + postgresql + sqlalchemy,1,1,,,1,85000.0,False
+3,flask + python + redis,1,0,,,0,,False
+3,flask + python + typescript,1,0,,,0,,False
+3,flask + rest + sqlalchemy,1,0,,,0,,False
+3,flask + sql + sqlalchemy,1,1,,,1,85000.0,False
+3,git + gitlab + java,1,0,,,0,,False
+3,git + gitlab + jenkins,1,0,,,0,,False
+3,git + gitlab + playwright,1,0,,,0,,False
+3,git + gitlab + python,1,0,,,0,,False
+3,git + gitlab + rest,1,0,,,0,,False
+3,git + gitlab + selenium,1,0,,,0,,False
+3,git + gitlab + sql,1,0,,,0,,False
+3,git + java + jenkins,1,0,,,0,,False
+3,git + java + playwright,1,0,,,0,,False
+3,git + java + pytest,1,1,,,1,280000.0,False
+3,git + java + react,1,1,,,1,280000.0,False
+3,git + java + rest,1,0,,,0,,False
+3,git + java + selenium,1,0,,,0,,False
+3,git + java + sql,1,0,,,0,,False
+3,git + jenkins + linux,1,0,,,0,,False
+3,git + jenkins + machine learning,1,0,,,0,,False
+3,git + jenkins + playwright,1,0,,,0,,False
+3,git + jenkins + pytorch,1,0,,,0,,False
+3,git + jenkins + rest,1,0,,,0,,False
+3,git + jenkins + selenium,1,0,,,0,,False
+3,git + jenkins + spark,1,0,,,0,,False
+3,git + jenkins + sql,1,0,,,0,,False
+3,git + linux + machine learning,1,0,,,0,,False
+3,git + linux + numpy,1,0,,,0,,False
+3,git + linux + postgresql,1,0,,,0,,False
+3,git + linux + pytorch,1,0,,,0,,False
+3,git + linux + rest,1,0,,,0,,False
+3,git + linux + spark,1,0,,,0,,False
+3,git + llm + python,1,0,,,0,,False
+3,git + machine learning + python,1,0,,,0,,False
+3,git + machine learning + pytorch,1,0,,,0,,False
+3,git + machine learning + spark,1,0,,,0,,False
+3,git + numpy + pandas,1,1,,,1,95000.0,False
+3,git + numpy + postgresql,1,1,,,1,95000.0,False
+3,git + pandas + postgresql,1,1,,,1,95000.0,False
+3,git + pandas + python,1,1,,,1,95000.0,False
+3,git + playwright + python,1,0,,,0,,False
+3,git + playwright + rest,1,0,,,0,,False
+3,git + playwright + selenium,1,0,,,0,,False
+3,git + playwright + sql,1,0,,,0,,False
+3,git + postgresql + pytest,1,0,,,0,,False
+3,git + postgresql + rabbitmq,1,1,,,1,120000.0,False
+3,git + postgresql + redis,1,1,,,1,120000.0,False
+3,git + postgresql + sqlalchemy,1,1,,,1,120000.0,False
+3,git + pytest + react,1,1,,,1,280000.0,False
+3,git + pytest + rest,1,0,,,0,,False
+3,git + python + pytorch,1,0,,,0,,False
+3,git + python + rabbitmq,1,1,,,1,120000.0,False
+3,git + python + redis,1,1,,,1,120000.0,False
+3,git + python + selenium,1,0,,,0,,False
+3,git + python + spark,1,0,,,0,,False
+3,git + python + sqlalchemy,1,1,,,1,120000.0,False
+3,git + pytorch + spark,1,0,,,0,,False
+3,git + rabbitmq + redis,1,1,,,1,120000.0,False
+3,git + rabbitmq + sqlalchemy,1,1,,,1,120000.0,False
+3,git + redis + sqlalchemy,1,1,,,1,120000.0,False
+3,git + rest + selenium,1,0,,,0,,False
+3,git + rest + sql,1,0,,,0,,False
+3,git + selenium + sql,1,0,,,0,,False
+3,github actions + gitlab + python,1,0,,,0,,False
+3,gitlab + go + jenkins,1,0,,,0,,False
+3,gitlab + go + kubernetes,1,0,,,0,,False
+3,gitlab + java + jenkins,1,0,,,0,,False
+3,gitlab + java + playwright,1,0,,,0,,False
+3,gitlab + java + python,1,0,,,0,,False
+3,gitlab + java + rest,1,0,,,0,,False
+3,gitlab + java + selenium,1,0,,,0,,False
+3,gitlab + java + sql,1,0,,,0,,False
+3,gitlab + jenkins + playwright,1,0,,,0,,False
+3,gitlab + jenkins + pytest,1,0,,,0,,False
+3,gitlab + jenkins + rest,1,0,,,0,,False
+3,gitlab + jenkins + sql,1,0,,,0,,False
+3,gitlab + kafka + pytest,1,0,,,0,,False
+3,gitlab + kafka + python,1,0,,,0,,False
+3,gitlab + kubernetes + numpy,1,0,,,0,,False
+3,gitlab + kubernetes + pytest,1,0,,,0,,False
+3,gitlab + kubernetes + vue,1,0,,,0,,False
+3,gitlab + mysql + postgresql,1,1,,,1,150000.0,False
+3,gitlab + mysql + python,1,1,,,1,150000.0,False
+3,gitlab + mysql + redis,1,1,,,1,150000.0,False
+3,gitlab + mysql + sqlalchemy,1,1,,,1,150000.0,False
+3,gitlab + nginx + postgresql,1,0,,,0,,False
+3,gitlab + nginx + python,1,0,,,0,,False
+3,gitlab + nginx + redis,1,0,,,0,,False
+3,gitlab + nginx + sql,1,0,,,0,,False
+3,gitlab + numpy + pytest,1,0,,,0,,False
+3,gitlab + numpy + python,1,0,,,0,,False
+3,gitlab + numpy + vue,1,0,,,0,,False
+3,gitlab + playwright + python,1,0,,,0,,False
+3,gitlab + playwright + rest,1,0,,,0,,False
+3,gitlab + playwright + selenium,1,0,,,0,,False
+3,gitlab + playwright + sql,1,0,,,0,,False
+3,gitlab + postgresql + sql,1,0,,,0,,False
+3,gitlab + postgresql + sqlalchemy,1,1,,,1,150000.0,False
+3,gitlab + pytest + selenium,1,0,,,0,,False
+3,gitlab + pytest + vue,1,0,,,0,,False
+3,gitlab + python + rest,1,0,,,0,,False
+3,gitlab + python + sqlalchemy,1,1,,,1,150000.0,False
+3,gitlab + python + vue,1,0,,,0,,False
+3,gitlab + redis + sql,1,0,,,0,,False
+3,gitlab + redis + sqlalchemy,1,1,,,1,150000.0,False
+3,gitlab + rest + selenium,1,0,,,0,,False
+3,gitlab + rest + sql,1,0,,,0,,False
+3,gitlab + selenium + sql,1,0,,,0,,False
+3,go + grafana + llm,1,1,,,0,,False
+3,go + grafana + prometheus,1,1,,,0,,False
+3,go + grafana + python,1,1,,,0,,False
+3,go + java + python,1,0,,,0,,False
+3,go + java + typescript,1,0,,,0,,False
+3,go + javascript + python,1,0,,,0,,False
+3,go + javascript + react,1,0,,,0,,False
+3,go + javascript + sql,1,0,,,0,,False
+3,go + jenkins + python,1,0,,,0,,False
+3,go + kubernetes + python,1,0,,,0,,False
+3,go + linux + python,1,0,,,0,,False
+3,go + llm + prometheus,1,1,,,0,,False
+3,go + llm + python,1,1,,,0,,False
+3,go + prometheus + python,1,1,,,0,,False
+3,go + python + react,1,0,,,0,,False
+3,go + python + sql,1,0,,,0,,False
+3,go + python + sqlalchemy,1,0,,,0,,False
+3,go + python + typescript,1,0,,,0,,False
+3,go + react + sql,1,0,,,0,,False
+3,grafana + llm + prometheus,1,1,,,0,,False
+3,grafana + llm + python,1,1,,,0,,False
+3,grafana + prometheus + python,1,1,,,0,,False
+3,graphql + mongodb + postgresql,1,0,,,0,,False
+3,graphql + mongodb + python,1,0,,,0,,False
+3,graphql + mongodb + rabbitmq,1,0,,,0,,False
+3,graphql + mongodb + redis,1,0,,,0,,False
+3,graphql + postgresql + python,1,0,,,0,,False
+3,graphql + postgresql + rabbitmq,1,0,,,0,,False
+3,graphql + postgresql + redis,1,0,,,0,,False
+3,graphql + python + rabbitmq,1,0,,,0,,False
+3,graphql + python + redis,1,0,,,0,,False
+3,graphql + rabbitmq + redis,1,0,,,0,,False
+3,html + javascript + python,1,1,,,1,195000.0,False
+3,java + javascript + python,1,0,,,0,,False
+3,java + jenkins + playwright,1,0,,,0,,False
+3,java + jenkins + python,1,0,,,0,,False
+3,java + jenkins + rest,1,0,,,0,,False
+3,java + jenkins + selenium,1,0,,,0,,False
+3,java + jenkins + sql,1,0,,,0,,False
+3,java + playwright + python,1,0,,,0,,False
+3,java + playwright + rest,1,0,,,0,,False
+3,java + playwright + selenium,1,0,,,0,,False
+3,java + playwright + sql,1,0,,,0,,False
+3,java + postgresql + python,1,0,,,0,,False
+3,java + postgresql + sql,1,0,,,0,,False
+3,java + pytest + python,1,1,,,1,280000.0,False
+3,java + pytest + react,1,1,,,1,280000.0,False
+3,java + python + react,1,1,,,1,280000.0,False
+3,java + python + selenium,1,0,,,0,,False
+3,java + python + sqlalchemy,1,0,,,0,,False
+3,java + python + typescript,1,0,,,0,,False
+3,java + rest + selenium,1,0,,,0,,False
+3,java + rest + sqlalchemy,1,0,,,0,,False
+3,java + selenium + sql,1,0,,,0,,False
+3,java + sql + sqlalchemy,1,0,,,0,,False
+3,javascript + linux + postgresql,1,1,,,1,85000.0,False
+3,javascript + linux + python,1,1,,,1,85000.0,False
+3,javascript + linux + sql,1,1,,,1,85000.0,False
+3,javascript + linux + sqlalchemy,1,1,,,1,85000.0,False
+3,javascript + llm + postgresql,1,1,,,1,200000.0,False
+3,javascript + llm + react,1,1,,,1,200000.0,False
+3,javascript + llm + typescript,1,0,,,0,,False
+3,javascript + postgresql + sqlalchemy,1,1,,,1,85000.0,False
+3,javascript + python + sqlalchemy,1,1,,,1,85000.0,False
+3,javascript + python + vue,1,0,,,0,,False
+3,javascript + react + sql,1,0,,,0,,False
+3,javascript + react + vue,1,0,,,0,,False
+3,javascript + sql + sqlalchemy,1,1,,,1,85000.0,False
+3,jenkins + linux + machine learning,1,0,,,0,,False
+3,jenkins + linux + python,1,0,,,0,,False
+3,jenkins + linux + pytorch,1,0,,,0,,False
+3,jenkins + linux + spark,1,0,,,0,,False
+3,jenkins + machine learning + python,1,0,,,0,,False
+3,jenkins + machine learning + pytorch,1,0,,,0,,False
+3,jenkins + machine learning + spark,1,0,,,0,,False
+3,jenkins + playwright + python,1,0,,,0,,False
+3,jenkins + playwright + rest,1,0,,,0,,False
+3,jenkins + playwright + selenium,1,0,,,0,,False
+3,jenkins + playwright + sql,1,0,,,0,,False
+3,jenkins + pytest + selenium,1,0,,,0,,False
+3,jenkins + pytest + sql,1,0,,,0,,False
+3,jenkins + python + pytorch,1,0,,,0,,False
+3,jenkins + python + rest,1,0,,,0,,False
+3,jenkins + python + spark,1,0,,,0,,False
+3,jenkins + pytorch + spark,1,0,,,0,,False
+3,jenkins + rest + selenium,1,0,,,0,,False
+3,jenkins + rest + sql,1,0,,,0,,False
+3,jenkins + selenium + sql,1,0,,,0,,False
+3,kafka + oop + python,1,1,,,1,225000.0,False
+3,kafka + oop + rabbitmq,1,1,,,1,225000.0,False
+3,kafka + oop + redis,1,1,,,1,225000.0,False
+3,kafka + postgresql + python,1,0,,,0,,False
+3,kafka + postgresql + sql,1,0,,,0,,False
+3,kafka + pytest + rest,1,0,,,0,,False
+3,kafka + pytest + sqlalchemy,1,0,,,0,,False
+3,kafka + python + rest,1,0,,,0,,False
+3,kafka + python + sql,1,0,,,0,,False
+3,kafka + python + sqlalchemy,1,0,,,0,,False
+3,kubernetes + nginx + python,1,1,,,1,260000.0,False
+3,kubernetes + nginx + rest,1,1,,,1,260000.0,False
+3,kubernetes + numpy + pytest,1,0,,,0,,False
+3,kubernetes + numpy + python,1,0,,,0,,False
+3,kubernetes + numpy + vue,1,0,,,0,,False
+3,kubernetes + pytest + vue,1,0,,,0,,False
+3,kubernetes + python + rest,1,1,,,1,260000.0,False
+3,kubernetes + python + sqlalchemy,1,0,,,0,,False
+3,kubernetes + python + vue,1,0,,,0,,False
+3,linux + machine learning + python,1,0,,,0,,False
+3,linux + machine learning + pytorch,1,0,,,0,,False
+3,linux + machine learning + spark,1,0,,,0,,False
+3,linux + numpy + python,1,0,,,0,,False
+3,linux + pandas + python,1,0,,,0,,False
+3,linux + postgresql + pytest,1,0,,,0,,False
+3,linux + postgresql + rest,1,0,,,0,,False
+3,linux + postgresql + sql,1,1,,,1,85000.0,False
+3,linux + postgresql + sqlalchemy,1,1,,,1,85000.0,False
+3,linux + pytest + rest,1,0,,,0,,False
+3,linux + python + pytorch,1,0,,,0,,False
+3,linux + python + redis,1,1,,,1,140000.0,False
+3,linux + python + spark,1,0,,,0,,False
+3,linux + pytorch + spark,1,0,,,0,,False
+3,llm + oop + python,1,0,,,0,,False
+3,llm + oop + rest,1,0,,,0,,False
+3,llm + postgresql + react,1,1,,,1,200000.0,False
+3,llm + postgresql + sql,1,0,,,0,,False
+3,llm + prometheus + python,1,1,,,0,,False
+3,llm + python + sql,1,0,,,0,,False
+3,llm + python + typescript,1,0,,,0,,False
+3,machine learning + python + pytorch,1,0,,,0,,False
+3,machine learning + python + spark,1,0,,,0,,False
+3,machine learning + pytorch + spark,1,0,,,0,,False
+3,mongodb + mysql + python,1,0,,,0,,False
+3,mongodb + mysql + rabbitmq,1,0,,,0,,False
+3,mongodb + mysql + redis,1,0,,,0,,False
+3,mongodb + postgresql + rabbitmq,1,0,,,0,,False
+3,mysql + postgresql + redis,1,1,,,1,150000.0,False
+3,mysql + postgresql + rest,1,0,,,0,,False
+3,mysql + postgresql + sql,1,1,,,1,110000.0,False
+3,mysql + postgresql + sqlalchemy,1,1,,,1,150000.0,False
+3,mysql + python + rabbitmq,1,0,,,0,,False
+3,mysql + python + rest,1,0,,,0,,False
+3,mysql + python + sql,1,1,,,1,110000.0,False
+3,mysql + python + sqlalchemy,1,1,,,1,150000.0,False
+3,mysql + rabbitmq + redis,1,0,,,0,,False
+3,mysql + redis + sqlalchemy,1,1,,,1,150000.0,False
+3,nginx + postgresql + python,1,0,,,0,,False
+3,nginx + postgresql + redis,1,0,,,0,,False
+3,nginx + postgresql + sql,1,0,,,0,,False
+3,nginx + pytest + python,1,0,,,0,,False
+3,nginx + pytest + sql,1,0,,,0,,False
+3,nginx + python + redis,1,0,,,0,,False
+3,nginx + python + rest,1,1,,,1,260000.0,False
+3,nginx + redis + sql,1,0,,,0,,False
+3,numpy + pandas + postgresql,1,1,,,1,95000.0,False
+3,numpy + pandas + pytorch,1,1,,,1,150000.0,False
+3,numpy + pandas + rest,1,0,,,0,,False
+3,numpy + pandas + spark,1,0,,,0,,False
+3,numpy + pandas + typescript,1,0,,,0,,False
+3,numpy + postgresql + python,1,1,,,1,95000.0,False
+3,numpy + pytest + python,1,0,,,0,,False
+3,numpy + pytest + vue,1,0,,,0,,False
+3,numpy + python + pytorch,1,1,,,1,150000.0,False
+3,numpy + python + rest,1,0,,,0,,False
+3,numpy + python + spark,1,0,,,0,,False
+3,numpy + python + typescript,1,0,,,0,,False
+3,numpy + python + vue,1,0,,,0,,False
+3,numpy + rest + typescript,1,0,,,0,,False
+3,oop + playwright + python,1,0,,,0,,False
+3,oop + postgresql + python,1,1,,,1,200000.0,False
+3,oop + pytest + python,1,0,,,0,,False
+3,oop + python + rabbitmq,1,1,,,1,225000.0,False
+3,oop + python + react,1,0,,,0,,False
+3,oop + python + redis,1,1,,,1,225000.0,False
+3,oop + python + sqlalchemy,1,0,,,0,,False
+3,oop + rabbitmq + redis,1,1,,,1,225000.0,False
+3,oop + rest + sqlalchemy,1,0,,,0,,False
+3,pandas + postgresql + python,1,1,,,1,95000.0,False
+3,pandas + python + pytorch,1,1,,,1,150000.0,False
+3,pandas + python + sql,1,0,,,0,,False
+3,pandas + python + typescript,1,0,,,0,,False
+3,pandas + rest + typescript,1,0,,,0,,False
+3,pandas + spark + sql,1,0,,,0,,False
+3,playwright + postgresql + python,1,0,,,0,,False
+3,playwright + postgresql + rest,1,0,,,0,,False
+3,playwright + pytest + python,1,0,,,0,,False
+3,playwright + python + sql,1,0,,,0,,False
+3,playwright + rest + selenium,1,0,,,0,,False
+3,playwright + rest + sql,1,0,,,0,,False
+3,playwright + selenium + sql,1,0,,,0,,False
+3,postgresql + pytest + python,1,0,,,0,,False
+3,postgresql + pytest + rest,1,0,,,0,,False
+3,postgresql + python + typescript,1,0,,,0,,False
+3,postgresql + rabbitmq + sqlalchemy,1,1,,,1,120000.0,False
+3,postgresql + react + rest,1,0,,,0,,False
+3,postgresql + react + typescript,1,0,,,0,,False
+3,postgresql + redis + sql,1,0,,,0,,False
+3,postgresql + rest + sql,1,0,,,0,,False
+3,postgresql + rest + typescript,1,0,,,0,,False
+3,postgresql + sql + sqlalchemy,1,1,,,1,85000.0,False
+3,pytest + python + react,1,1,,,1,280000.0,False
+3,pytest + python + selenium,1,0,,,0,,False
+3,pytest + python + sqlalchemy,1,0,,,0,,False
+3,pytest + python + vue,1,0,,,0,,False
+3,python + pytorch + spark,1,0,,,0,,False
+3,python + pytorch + tensorflow,1,1,,,1,140000.0,False
+3,python + rabbitmq + sqlalchemy,1,1,,,1,120000.0,False
+3,python + react + rest,1,0,,,0,,False
+3,python + react + sql,1,0,,,0,,False
+3,python + react + typescript,1,0,,,0,,False
+3,python + redis + sql,1,0,,,0,,False
+3,python + rest + selenium,1,0,,,0,,False
+3,python + selenium + sql,1,0,,,0,,False
+3,python + spark + sql,1,0,,,0,,False
+3,rabbitmq + redis + sqlalchemy,1,1,,,1,120000.0,False
+3,react + rest + typescript,1,0,,,0,,False
+3,rest + selenium + sql,1,0,,,0,,False
+3,rest + sql + sqlalchemy,1,0,,,0,,False
